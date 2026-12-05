@@ -1,0 +1,103 @@
+{
+  "status": "complete",
+  "completed_at_utc": "2026-12-05T16:11:51.090547+00:00",
+  "images": 80,
+  "dataset_sha256": "298fdd2e4c3e894f78fb58af8ead24a382cac2ed1fd52df453ed13e93967c1e1",
+  "release_config_sha256": "dea55fdf4691eba120dc7161043391220972a90974d8da89c24079bd72a4bae7",
+  "model": {
+    "name": "RF-DETR Nano v6 → manually annotated ordinary + CLIP ViT-B/32",
+    "confidence": 0.425,
+    "proposal_confidence": 0.35,
+    "nms_iou": 0.7,
+    "clip_margin": 0.03,
+    "detector_sha256": "0513dd5e63a1fb525c0f4aeb2e29231cebf9c57ed066b17c19c6104f895e641c",
+    "clip_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "hand_mask_sha256": "934d84eb92bf7d8b3cb9524995d39f9948263a86be43b858bd337ddbf5c2b1fe",
+    "device": "cpu"
+  },
+  "machine": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "architecture": "arm64",
+    "processor": "arm",
+    "logical_cpus": 10,
+    "python": "3.12.14"
+  },
+  "timing": {
+    "inference_mean_ms": 73.33,
+    "inference_median_ms": 55.0,
+    "wall_seconds_including_model_load_and_inputs": 8.885
+  },
+  "outputs": {
+    "per_image": "predictions.json",
+    "coco_images_and_categories": "images.coco.json",
+    "coco_working": "predictions.coco.json",
+    "coco_raw_ranked": "ranked.coco.json"
+  },
+  "metrics": {
+    "working_point": {
+      "confidence": 0.425,
+      "match_iou": 0.5,
+      "per_class": {
+        "apple": {
+          "precision": 0.8552631578947368,
+          "recall": 0.6565656565656566,
+          "f1": 0.7428571428571429,
+          "tp": 65,
+          "fp": 11,
+          "fn": 34,
+          "count_mae": 0.5375
+        },
+        "banana": {
+          "precision": 0.9245283018867925,
+          "recall": 0.6125,
+          "f1": 0.7368421052631579,
+          "tp": 49,
+          "fp": 4,
+          "fn": 31,
+          "count_mae": 0.3875
+        },
+        "pear": {
+          "precision": 0.6027397260273972,
+          "recall": 0.7457627118644068,
+          "f1": 0.6666666666666666,
+          "tp": 44,
+          "fp": 29,
+          "fn": 15,
+          "count_mae": 0.5
+        },
+        "orange": {
+          "precision": 0.81,
+          "recall": 0.8709677419354839,
+          "f1": 0.8393782383419689,
+          "tp": 81,
+          "fp": 19,
+          "fn": 12,
+          "count_mae": 0.3375
+        }
+      },
+      "macro_f1": 0.746436038282234,
+      "count_mae": 1.1125,
+      "count_mae_per_image_and_class": 0.440625
+    },
+    "ap_working_predictions": {
+      "map50": 0.6800461289978986,
+      "map50_95": 0.508600952058937,
+      "map_classes_with_ground_truth": [
+        "apple",
+        "banana",
+        "orange",
+        "pear"
+      ]
+    },
+    "ap_raw_detector_ranked_before_nms_and_verifiers": {
+      "map50": 0.8204364945709978,
+      "map50_95": 0.5976128851914736,
+      "map_classes_with_ground_truth": [
+        "apple",
+        "banana",
+        "orange",
+        "pear"
+      ]
+    }
+  }
+}

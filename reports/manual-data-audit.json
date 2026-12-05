@@ -1,0 +1,269 @@
+{
+  "sha256": {
+    "ordinary": "caa609c03746d6dc49be7f8244f0142c7682145a6a86a70f7d06b2d8dd153b34",
+    "augmented_mild": "d640610a4b9458423489a794ae4f8077dc15bd983a106e2de2a6d140102eb277",
+    "fruits_yolo_csv": "093901be9230532777eccc7f558ecf36551a587fa39d73af00e7be97b0aab56c"
+  },
+  "counts_by_archive": {
+    "ordinary": {
+      "train": {
+        "all": {
+          "images": 197,
+          "positive": 160,
+          "apple": 126,
+          "background": 37,
+          "known_wikimedia": 5,
+          "exif_capture_datetime_present": 5,
+          "banana": 86,
+          "orange": 107,
+          "pear": 186
+        },
+        "unconfirmed_team_candidate": {
+          "images": 192,
+          "positive": 160,
+          "apple": 126,
+          "background": 32,
+          "banana": 86,
+          "orange": 107,
+          "pear": 186
+        }
+      },
+      "val": {
+        "all": {
+          "images": 80,
+          "positive": 67,
+          "apple": 99,
+          "background": 13,
+          "known_wikimedia": 1,
+          "exif_capture_datetime_present": 1,
+          "banana": 80,
+          "orange": 93,
+          "pear": 59
+        },
+        "unconfirmed_team_candidate": {
+          "images": 79,
+          "positive": 67,
+          "apple": 99,
+          "background": 12,
+          "banana": 80,
+          "orange": 93,
+          "pear": 59
+        }
+      }
+    },
+    "augmented_mild": {
+      "train": {
+        "all": {
+          "images": 197,
+          "positive": 160,
+          "apple": 126,
+          "background": 37,
+          "known_wikimedia": 5,
+          "exif_capture_datetime_present": 4,
+          "banana": 86,
+          "orange": 107,
+          "pear": 186
+        },
+        "unconfirmed_team_candidate": {
+          "images": 192,
+          "positive": 160,
+          "apple": 126,
+          "background": 32,
+          "banana": 86,
+          "orange": 107,
+          "pear": 186
+        }
+      },
+      "val": {
+        "all": {
+          "images": 80,
+          "positive": 67,
+          "apple": 99,
+          "background": 13,
+          "known_wikimedia": 1,
+          "exif_capture_datetime_present": 1,
+          "banana": 80,
+          "orange": 93,
+          "pear": 59
+        },
+        "unconfirmed_team_candidate": {
+          "images": 79,
+          "positive": 67,
+          "apple": 99,
+          "background": 12,
+          "banana": 80,
+          "orange": 93,
+          "pear": 59
+        }
+      }
+    },
+    "fruits_yolo_csv": {
+      "train": {
+        "all": {
+          "images": 186,
+          "positive": 149,
+          "apple": 106,
+          "background": 37,
+          "known_wikimedia": 5,
+          "exif_capture_datetime_present": 5,
+          "banana": 85,
+          "orange": 106,
+          "pear": 185
+        },
+        "unconfirmed_team_candidate": {
+          "images": 181,
+          "positive": 149,
+          "apple": 106,
+          "background": 32,
+          "banana": 85,
+          "orange": 106,
+          "pear": 185
+        }
+      },
+      "val": {
+        "all": {
+          "images": 80,
+          "positive": 67,
+          "apple": 103,
+          "background": 13,
+          "known_wikimedia": 1,
+          "exif_capture_datetime_present": 1,
+          "banana": 80,
+          "orange": 93,
+          "pear": 68
+        },
+        "unconfirmed_team_candidate": {
+          "images": 79,
+          "positive": 67,
+          "apple": 103,
+          "background": 12,
+          "banana": 80,
+          "orange": 93,
+          "pear": 68
+        }
+      }
+    }
+  },
+  "ordinary_vs_csv": {
+    "only_ordinary": [
+      "images/train/mixed_new_001.jpeg",
+      "images/train/mixed_new_002.jpeg",
+      "images/train/mixed_new_003.jpeg",
+      "images/train/mixed_new_004.jpeg",
+      "images/train/mixed_new_005.jpeg",
+      "images/train/mixed_new_006.jpeg",
+      "images/train/mixed_new_007.jpeg",
+      "images/train/mixed_new_008.jpeg",
+      "images/train/mixed_new_009.jpeg",
+      "images/train/mixed_new_010.jpeg",
+      "images/train/mixed_new_011.jpeg"
+    ],
+    "only_csv": [],
+    "same_name_changed_labels": [
+      "images/val/mixed_005.jpg"
+    ]
+  },
+  "mild_train_operations_before_filter": {
+    "unchanged": 138,
+    "motion_blur": 30,
+    "noise": 14,
+    "darken": 15
+  },
+  "mild_train_operations_after_filter": {
+    "motion_blur": 30,
+    "unchanged": 136,
+    "noise": 13,
+    "darken": 14
+  },
+  "perceptual_hash_distance": 6,
+  "public_images_checked": 163,
+  "possible_public_matches": [
+    {
+      "file": "images/train/apple_001.jpg",
+      "match": "ours/open-images/d063738ddb1cd0b7.jpg",
+      "distance": 0,
+      "identical_bytes": false,
+      "split": "train"
+    },
+    {
+      "file": "images/train/orange_019.jpg",
+      "match": "ours/open-images/cf2db30d704d71e4.jpg",
+      "distance": 0,
+      "identical_bytes": false,
+      "split": "train"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "images/train/apple_001.jpg",
+      "match": "ours/open-images/d063738ddb1cd0b7.jpg",
+      "distance": 0,
+      "identical_bytes": false,
+      "reason": "train_near_val_or_public"
+    },
+    {
+      "file": "images/train/banana_026.jpg",
+      "match": "images/train/banana_002.jpg",
+      "reason": "exact_within_split"
+    },
+    {
+      "file": "images/train/banana_027.jpg",
+      "match": "images/train/banana_020.jpg",
+      "reason": "exact_within_split"
+    },
+    {
+      "file": "images/train/orange_019.jpg",
+      "match": "ours/open-images/cf2db30d704d71e4.jpg",
+      "distance": 0,
+      "identical_bytes": false,
+      "reason": "train_near_val_or_public"
+    }
+  ],
+  "retained": {
+    "train": {
+      "all": {
+        "images": 193,
+        "positive": 156,
+        "apple": 124,
+        "background": 37,
+        "known_wikimedia": 5,
+        "exif_capture_datetime_present": 5,
+        "banana": 84,
+        "orange": 106,
+        "pear": 186
+      },
+      "unconfirmed_team_candidate": {
+        "images": 188,
+        "positive": 156,
+        "apple": 124,
+        "background": 32,
+        "banana": 84,
+        "orange": 106,
+        "pear": 186
+      }
+    },
+    "val": {
+      "all": {
+        "images": 80,
+        "positive": 67,
+        "apple": 99,
+        "background": 13,
+        "known_wikimedia": 1,
+        "exif_capture_datetime_present": 1,
+        "banana": 80,
+        "orange": 93,
+        "pear": 59
+      },
+      "unconfirmed_team_candidate": {
+        "images": 79,
+        "positive": 67,
+        "apple": 99,
+        "background": 12,
+        "banana": 80,
+        "orange": 93,
+        "pear": 59
+      }
+    }
+  },
+  "provenance": "Wikimedia photos are known external. A missing Wikimedia link does not certify team capture."
+}

@@ -1,0 +1,16 @@
+{
+  "sha256": "7d2942a8c5f6e8fe9d4cc2c2ddfc1c21a122b53a4dfdee53abe2d1f7adb53032",
+  "file": "checkpoint_best_total.pth",
+  "data": "dataset",
+  "epochs": 3,
+  "batch_size": 8,
+  "device": "mps",
+  "seed": 20261205,
+  "learning_rate": 5e-05,
+  "freeze_encoder": true,
+  "image_resolution": 384,
+  "use_ema": true,
+  "starting_sha256": "6627382f779f9a837e51de55453affb36c16949c86733a96ad623ca6eaf1cf34",
+  "train_annotations_sha256": "187f9fe720ba85d86cb30f7839af0776af77dc237f8e5dfc6dfb17aad44800aa",
+  "validation_annotations_sha256": "2bfefe4c36ab2c3562587e3ce796068204b066a36d5e5cbe6bb7b4bc904ed690"
+}

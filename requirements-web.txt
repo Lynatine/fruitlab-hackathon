@@ -1,0 +1,9 @@
+Flask==3.1.2
+Pillow==12.2.0
+numpy==2.5.5
+torch==2.9.1
+torchvision==0.24.1
+pycocotools==2.0.10
+rfdetr==1.13.0
+safetensors==0.8.0
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6

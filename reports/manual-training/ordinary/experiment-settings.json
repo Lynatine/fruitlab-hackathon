@@ -1,0 +1,14 @@
+{
+  "data": "ordinary",
+  "epochs": 3,
+  "batch_size": 8,
+  "device": "mps",
+  "seed": 20261205,
+  "learning_rate": 5e-05,
+  "freeze_encoder": true,
+  "image_resolution": 384,
+  "use_ema": true,
+  "starting_sha256": "6627382f779f9a837e51de55453affb36c16949c86733a96ad623ca6eaf1cf34",
+  "train_annotations_sha256": "a9884aa28c426178feb56ebe6f2d56955b25b2c6133b0724c3f31e01dfab3592",
+  "validation_annotations_sha256": "2bfefe4c36ab2c3562587e3ce796068204b066a36d5e5cbe6bb7b4bc904ed690"
+}

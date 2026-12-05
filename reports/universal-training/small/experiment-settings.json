@@ -1,0 +1,16 @@
+{
+  "data": "ordinary_and_v6_train_rehearsal",
+  "architecture": "RF-DETR Small, native 512",
+  "starting_weights": "COCO",
+  "starting_sha256": "d81979a9213a2109345158ce9232668df4c1ae52e9b8db3f2ec0a8cbad959b33",
+  "image_resolution": 512,
+  "epochs": 5,
+  "batch_size": 4,
+  "learning_rate": 0.00015,
+  "device": "mps",
+  "seed": 20261205,
+  "freeze_encoder": true,
+  "use_ema": true,
+  "train_annotations_sha256": "187f9fe720ba85d86cb30f7839af0776af77dc237f8e5dfc6dfb17aad44800aa",
+  "validation_annotations_sha256": "2bfefe4c36ab2c3562587e3ce796068204b066a36d5e5cbe6bb7b4bc904ed690"
+}

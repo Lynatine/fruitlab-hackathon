@@ -1,0 +1,100 @@
+{
+  "detector_sha256": "0513dd5e63a1fb525c0f4aeb2e29231cebf9c57ed066b17c19c6104f895e641c",
+  "data_sha256": "c07cf227e899bd86af2b0d42121d341270fe6c2021814738b1107ace1e5dfc22",
+  "confidence": 0.35,
+  "nms_iou": 0.7,
+  "clip": {
+    "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "margin": 0.03,
+    "prompts": {
+      "whole_orange": [
+        "a photo of a whole orange fruit with intact peel",
+        "a photo of an uncut sweet orange fruit"
+      ],
+      "lemon": [
+        "a photo of a whole yellow lemon",
+        "a photo of a lemon fruit"
+      ],
+      "cut_citrus": [
+        "a photo of sliced citrus fruit showing the inside",
+        "a photo of a cut half of an orange or a grapefruit"
+      ],
+      "grapefruit": [
+        "a photo of a whole grapefruit fruit",
+        "a photo of an uncut grapefruit"
+      ],
+      "mandarin": [
+        "a photo of a mandarin or tangerine fruit",
+        "a photo of a whole small clementine fruit"
+      ],
+      "other": [
+        "a crop of food or an object that is not a citrus fruit",
+        "a photo of other fruit or vegetables"
+      ]
+    },
+    "crop_padding": 0.12
+  },
+  "ap_scope": "final_predictions_after_operating_threshold_and_filters",
+  "stress_profiles": {
+    "clean": {}
+  },
+  "scores": {
+    "clean": {
+      "confidence": 0.35,
+      "match_iou": 0.5,
+      "per_class": {
+        "apple": {
+          "precision": 0.8376068376068376,
+          "recall": 0.9074074074074074,
+          "f1": 0.8711111111111111,
+          "tp": 98,
+          "fp": 19,
+          "fn": 10,
+          "count_mae": 0.15337423312883436
+        },
+        "banana": {
+          "precision": 0.7560975609756098,
+          "recall": 0.8611111111111112,
+          "f1": 0.8051948051948052,
+          "tp": 31,
+          "fp": 10,
+          "fn": 5,
+          "count_mae": 0.07975460122699386
+        },
+        "pear": {
+          "precision": 0.5344827586206896,
+          "recall": 0.6888888888888889,
+          "f1": 0.6019417475728155,
+          "tp": 31,
+          "fp": 27,
+          "fn": 14,
+          "count_mae": 0.2392638036809816
+        },
+        "orange": {
+          "precision": 0.85,
+          "recall": 0.796875,
+          "f1": 0.8225806451612904,
+          "tp": 51,
+          "fp": 9,
+          "fn": 13,
+          "count_mae": 0.12269938650306748
+        }
+      },
+      "macro_f1": 0.7752070772600055,
+      "count_mae": 0.49693251533742333,
+      "map50": 0.7789718030403713,
+      "map50_95": 0.6134132090908299,
+      "map_classes_with_ground_truth": [
+        "apple",
+        "banana",
+        "orange",
+        "pear"
+      ],
+      "images": 163,
+      "exact_total": 126,
+      "exact_per_class": 122,
+      "background_count_mae": 0.5689655172413793,
+      "median_seconds_per_image": 0.09875912498682737
+    }
+  }
+}

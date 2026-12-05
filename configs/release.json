@@ -1,0 +1,19 @@
+{
+  "name": "FruitLab Universal · RF-DETR Small + Nano + CLIP · коррекция света",
+  "detector_file": "rf-detr-small-mixed.pth",
+  "detector_sha256": "d6a87aa620067b64c2e94a01367712233697bcfa35d763871f9607f2b0ebe055",
+  "banana_detector_file": "rf-detr-nano-ordinary.pth",
+  "banana_detector_sha256": "e19054636517528111dbd2acf827f5c4d42327b43c0e2b2e9de3e9575c779d89",
+  "final_confidence_by_class": {
+    "apple": 0.35,
+    "banana": 0.425,
+    "pear": 0.525,
+    "orange": 0.35
+  },
+  "dark_exposure": {
+    "median_max": 0.26,
+    "p90_max": 0.69,
+    "gamma": 0.74
+  },
+  "banana_refinement": true
+}

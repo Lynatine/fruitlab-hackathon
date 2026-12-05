@@ -1,0 +1,17 @@
+{
+  "archive": "fruitlab-release-weights.tar.gz",
+  "archive_sha256": "0aaecc43f9cde9962933ceea50c10f391aa21d2fb3bf0b28eb121847c74660ab",
+  "transformation": "Training-only paths were made relative and standardized in serialized metadata. All members holding model tensors have identical bytes.",
+  "checkpoints": {
+    "rf-detr-small-mixed.pth": {
+      "training_checkpoint_sha256": "3b0668ac638008a1fe114433e288a59ba4a74cc5f6e244bb278e6f40ae8ea6ca",
+      "release_checkpoint_sha256": "d6a87aa620067b64c2e94a01367712233697bcfa35d763871f9607f2b0ebe055"
+    },
+    "rf-detr-nano-ordinary.pth": {
+      "training_checkpoint_sha256": "0513dd5e63a1fb525c0f4aeb2e29231cebf9c57ed066b17c19c6104f895e641c",
+      "release_checkpoint_sha256": "e19054636517528111dbd2acf827f5c4d42327b43c0e2b2e9de3e9575c779d89"
+    }
+  },
+  "reference_config_sha256": "0cf58759beda088510c00dbecd02d01eb43da64feb29cfe7e977cb57db6ad922",
+  "packaged_baseline_config_sha256": "5d908ef8e7b16f21e6bf8887ef34b63fefea8225c9c2f016d5c1bd3509164348"
+}

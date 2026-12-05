@@ -1,0 +1,32 @@
+GPU available: True (mps), used: True
+Trainable params: 9.8 M                                                         
+Non-trainable params: 22.0 M                                                    
+Seed set to 20261205
+Epoch 0: 100%|██████████| 91/91 [02:34<00:00,  0.59it/s, loss=7.280, loss_cls=1.070, loss_box=0.0677, loss_giou=0.146, train/lr=0.00015]
+Epoch 0: 100%|██████████| 91/91 [02:34<00:00,  0.59it/s, loss=7.290, loss_cls=1.060, loss_box=0.0677, loss_giou=0.146, train/lr=0.00015]
+Validation DataLoader 0: 100%|██████████| 20/20 [00:06<00:00,  3.25it/s]            Val (ema) (Epoch 1/5) — Overall Metrics             
+Epoch 0: 100%|██████████| 91/91 [02:40<00:00,  0.57it/s, loss=7.290, loss_cls=1.060, loss_box=0.0677, loss_giou=0.146, train/lr=0.00015, val/ema_mAP_50_95=0.515, val/mAP_50_95=0.515, val/F1=0.610][2026-12-05 19:30:49] [INFO] rf-detr - Best EMA metric improved to 0.5145 (epoch 0)
+Epoch 0: 100%|██████████| 91/91 [02:41<00:00,  0.57it/s, loss=7.290, loss_cls=1.060, loss_box=0.0677, loss_giou=0.146, train/lr=0.00015, val/ema_mAP_50_95=0.515, val/mAP_50_95=0.515, val/F1=0.610, train/loss=7.290]
+Epoch 1: 100%|██████████| 91/91 [02:23<00:00,  0.63it/s, loss=6.130, loss_cls=0.757, loss_box=0.067, loss_giou=0.144, train/lr=0.00015, val/ema_mAP_50_95=0.515, val/mAP_50_95=0.515, val/F1=0.610, train/loss=7.290]
+Epoch 1: 100%|██████████| 91/91 [02:23<00:00,  0.63it/s, loss=6.100, loss_cls=0.754, loss_box=0.0664, loss_giou=0.143, train/lr=0.00015, val/ema_mAP_50_95=0.515, val/mAP_50_95=0.515, val/F1=0.610, train/loss=7.290]
+Validation DataLoader 0: 100%|██████████| 20/20 [00:07<00:00,  2.81it/s]            Val (ema) (Epoch 2/5) — Overall Metrics             
+Epoch 1: 100%|██████████| 91/91 [02:31<00:00,  0.60it/s, loss=6.100, loss_cls=0.754, loss_box=0.0664, loss_giou=0.143, train/lr=0.00015, val/ema_mAP_50_95=0.616, val/mAP_50_95=0.616, val/F1=0.751, train/loss=7.290][2026-12-05 19:33:21] [INFO] rf-detr - Best EMA metric improved to 0.6162 (epoch 1)
+Epoch 1: 100%|██████████| 91/91 [02:31<00:00,  0.60it/s, loss=6.100, loss_cls=0.754, loss_box=0.0664, loss_giou=0.143, train/lr=0.00015, val/ema_mAP_50_95=0.616, val/mAP_50_95=0.616, val/F1=0.751, train/loss=6.100]
+Epoch 2: 100%|██████████| 91/91 [02:35<00:00,  0.58it/s, loss=5.450, loss_cls=0.631, loss_box=0.0623, loss_giou=0.140, train/lr=0.00015, val/ema_mAP_50_95=0.616, val/mAP_50_95=0.616, val/F1=0.751, train/loss=6.100]
+Epoch 2: 100%|██████████| 91/91 [02:35<00:00,  0.58it/s, loss=5.450, loss_cls=0.630, loss_box=0.0623, loss_giou=0.140, train/lr=0.00015, val/ema_mAP_50_95=0.616, val/mAP_50_95=0.616, val/F1=0.751, train/loss=6.100]
+Validation DataLoader 0: 100%|██████████| 20/20 [00:06<00:00,  2.92it/s]            Val (ema) (Epoch 3/5) — Overall Metrics             
+Epoch 2: 100%|██████████| 91/91 [02:43<00:00,  0.56it/s, loss=5.450, loss_cls=0.630, loss_box=0.0623, loss_giou=0.140, train/lr=0.00015, val/ema_mAP_50_95=0.638, val/mAP_50_95=0.638, val/F1=0.793, train/loss=6.100][2026-12-05 19:36:06] [INFO] rf-detr - Best EMA metric improved to 0.6384 (epoch 2)
+Epoch 2: 100%|██████████| 91/91 [02:43<00:00,  0.56it/s, loss=5.450, loss_cls=0.630, loss_box=0.0623, loss_giou=0.140, train/lr=0.00015, val/ema_mAP_50_95=0.638, val/mAP_50_95=0.638, val/F1=0.793, train/loss=5.450]
+Epoch 3: 100%|██████████| 91/91 [02:57<00:00,  0.51it/s, loss=5.270, loss_cls=0.601, loss_box=0.0614, loss_giou=0.138, train/lr=0.00015, val/ema_mAP_50_95=0.638, val/mAP_50_95=0.638, val/F1=0.793, train/loss=5.450]
+Epoch 3: 100%|██████████| 91/91 [02:57<00:00,  0.51it/s, loss=5.270, loss_cls=0.601, loss_box=0.0616, loss_giou=0.138, train/lr=0.00015, val/ema_mAP_50_95=0.638, val/mAP_50_95=0.638, val/F1=0.793, train/loss=5.450]
+Validation DataLoader 0: 100%|██████████| 20/20 [00:08<00:00,  2.44it/s]            Val (ema) (Epoch 4/5) — Overall Metrics             
+Epoch 3: 100%|██████████| 91/91 [03:05<00:00,  0.49it/s, loss=5.270, loss_cls=0.601, loss_box=0.0616, loss_giou=0.138, train/lr=0.00015, val/ema_mAP_50_95=0.648, val/mAP_50_95=0.648, val/F1=0.784, train/loss=5.450][2026-12-05 19:39:13] [INFO] rf-detr - Best EMA metric improved to 0.6482 (epoch 3)
+Epoch 3: 100%|██████████| 91/91 [03:06<00:00,  0.49it/s, loss=5.270, loss_cls=0.601, loss_box=0.0616, loss_giou=0.138, train/lr=0.00015, val/ema_mAP_50_95=0.648, val/mAP_50_95=0.648, val/F1=0.784, train/loss=5.270]
+Epoch 4: 100%|██████████| 91/91 [02:34<00:00,  0.59it/s, loss=5.110, loss_cls=0.569, loss_box=0.0591, loss_giou=0.135, train/lr=0.00015, val/ema_mAP_50_95=0.648, val/mAP_50_95=0.648, val/F1=0.784, train/loss=5.270]
+Epoch 4: 100%|██████████| 91/91 [02:34<00:00,  0.59it/s, loss=5.110, loss_cls=0.569, loss_box=0.059, loss_giou=0.135, train/lr=0.00015, val/ema_mAP_50_95=0.648, val/mAP_50_95=0.648, val/F1=0.784, train/loss=5.270] 
+Validation DataLoader 0: 100%|██████████| 20/20 [00:06<00:00,  3.07it/s]            Val (ema) (Epoch 5/5) — Overall Metrics             
+Epoch 4: 100%|██████████| 91/91 [02:41<00:00,  0.56it/s, loss=5.110, loss_cls=0.569, loss_box=0.059, loss_giou=0.135, train/lr=0.00015, val/ema_mAP_50_95=0.656, val/mAP_50_95=0.656, val/F1=0.795, train/loss=5.270][2026-12-05 19:41:55] [INFO] rf-detr - Best EMA metric improved to 0.6559 (epoch 4)
+Epoch 4: 100%|██████████| 91/91 [02:41<00:00,  0.56it/s, loss=5.110, loss_cls=0.569, loss_box=0.059, loss_giou=0.135, train/lr=0.00015, val/ema_mAP_50_95=0.656, val/mAP_50_95=0.656, val/F1=0.795, train/loss=5.110]`Trainer.fit` stopped: `max_epochs=5` reached.
+Epoch 4: 100%|██████████| 91/91 [02:42<00:00,  0.56it/s, loss=5.110, loss_cls=0.569, loss_box=0.059, loss_giou=0.135, train/lr=0.00015, val/ema_mAP_50_95=0.656, val/mAP_50_95=0.656, val/F1=0.795, train/loss=5.110]
+[2026-12-05 19:41:57] [INFO] rf-detr - Best total checkpoint saved from EMA (regular=0.0000, ema=0.6559)
+runs/universal-small/small/checkpoint_best_total.pth SHA-256 3b0668ac638008a1fe114433e288a59ba4a74cc5f6e244bb278e6f40ae8ea6ca

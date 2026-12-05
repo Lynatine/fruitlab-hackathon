@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>FruitLab — распознавание фруктов</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='fruit_web.css') }}">
+  <script src="{{ url_for('static', filename='fruit_web.js') }}" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#analysis"><span class="brand-mark" aria-hidden="true"></span>FruitLab</a>
+      <nav aria-label="Разделы">
+        <a href="#analysis" id="nav-analysis" aria-current="page">Анализ фото</a>
+        <a href="#history" id="nav-history">История</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div id="analysis-view">
+      <div class="page-heading">
+        <h1>Распознавание фруктов</h1>
+        <p>Загрузите фото, чтобы найти и посчитать фрукты.</p>
+      </div>
+      <div class="workspace">
+        <section class="panel photo-panel" aria-labelledby="photo-title">
+          <div class="panel-heading">
+            <h2 id="photo-title">Фотография</h2>
+            <div class="actions">
+              <button id="new-photo" class="secondary" type="button" hidden>Другое фото</button>
+              <button id="save-photo" type="button" hidden>Сохранить</button>
+            </div>
+          </div>
+          <div id="photo-message" class="message" role="status" hidden></div>
+          <label class="drop-zone" id="drop-zone" for="image-input">
+            <span class="upload-mark" aria-hidden="true">↑</span>
+            <strong>Перетащите фото сюда</strong>
+            <span class="button">Выбрать фото</span>
+            <small>JPEG или PNG · до 25 МБ</small>
+            <input id="image-input" type="file" accept="image/jpeg,image/png,.jpg,.jpeg,.png">
+          </label>
+          <figure id="preview" hidden>
+            <div class="preview-canvas">
+              <div id="image-frame" class="image-frame">
+                <img id="photo" alt="Фото для распознавания">
+                <div id="overlays" class="overlays" aria-hidden="true"></div>
+              </div>
+            </div>
+            <figcaption class="photo-caption">
+              <span id="photo-name"></span>
+              <label class="checkbox"><input type="checkbox" id="show-boxes" checked> Показывать рамки</label>
+            </figcaption>
+          </figure>
+        </section>
+
+        <aside class="panel results-panel" aria-labelledby="results-title">
+          <div class="panel-heading">
+            <h2 id="results-title">Результат</h2>
+          </div>
+          <div class="total-row">
+            <span>Всего фруктов</span>
+            <strong id="total-count" aria-live="polite">—</strong>
+          </div>
+          <ul class="counts" aria-label="Количество по классам">
+            {% for slug, label in classes %}
+            <li><span><i class="swatch {{ slug }}"></i>{{ label }}</span><strong id="count-{{ slug }}">—</strong></li>
+            {% endfor %}
+          </ul>
+          <section id="object-section" class="object-section" aria-labelledby="objects-title" hidden>
+            <h3 id="objects-title">Найденные объекты</h3>
+            <p id="no-objects" class="muted" hidden>На фото не найдено целевых фруктов.</p>
+            <ol id="objects"></ol>
+          </section>
+        </aside>
+      </div>
+    </div>
+
+    <div id="history-view" hidden>
+      <div class="page-heading history-heading">
+        <div>
+          <h1>История</h1>
+          <p>Сохранённые фотографии и результаты распознавания.</p>
+        </div>
+        <div class="export-set" id="export-history" hidden>
+          <span>Вся история</span>
+          <a class="button secondary" href="/api/export/csv" download>CSV</a>
+          <a class="button secondary" href="/api/export/json" download>JSON</a>
+        </div>
+      </div>
+      <div id="history-message" class="message" role="status" hidden></div>
+      <div id="history-empty" class="panel empty-history" hidden>
+        <p>Здесь появятся сохранённые результаты.</p>
+        <a class="button" href="#analysis">Анализировать фото</a>
+      </div>
+      <div id="history-grid" class="history-grid"></div>
+    </div>
+  </main>
+
+  <template id="history-card">
+    <article class="panel history-card">
+      <button type="button" class="history-open">
+        <img alt="" loading="lazy">
+        <span><strong></strong><time></time></span>
+      </button>
+      <div class="history-footer">
+        <span></span>
+        <div class="actions">
+          <a class="button secondary" data-format="csv" download>CSV</a>
+          <a class="button secondary" data-format="json" download>JSON</a>
+        </div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>

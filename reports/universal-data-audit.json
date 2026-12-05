@@ -1,0 +1,2592 @@
+{
+  "v6_archive_sha256": "a01cd57efd90a97a79774ece7c1049be891d322e2aeaf1f3cc174557e410fa7e",
+  "manual_input_training_images": 193,
+  "v6_input_training_images": 172,
+  "validation_images": 80,
+  "public_images_screened": 163,
+  "v6_validation_and_test_images_screened": 148,
+  "phash_distance": 6,
+  "train_source_counts": {
+    "manual": {
+      "apple": 124,
+      "images": 192,
+      "positive": 156,
+      "background": 36,
+      "banana": 84,
+      "orange": 106,
+      "pear": 186
+    },
+    "v6": {
+      "apple": 118,
+      "images": 172,
+      "positive": 142,
+      "banana": 62,
+      "orange": 57,
+      "pear": 194,
+      "background": 30
+    }
+  },
+  "exclusions": [
+    {
+      "file": "v6/valid/oi_89ed54d428adb296.jpg",
+      "reason": "Expected one static fruit image within the project size limit."
+    },
+    {
+      "file": "manual/train/background_013.jpg",
+      "match": "manual/train/background_029.jpg",
+      "reason": "verified_resized_wikimedia_duplicate"
+    }
+  ],
+  "train_manifest": [
+    {
+      "source": "manual/train/apple_003.jpg",
+      "file_name": "manual-apple_003.jpg",
+      "source_sha256": "f86e5b26c6a09e5f4209ac36605cbec9d7649849ad7b2b8fd748ea1a1d46c91f",
+      "encoded_sha256": "f86e5b26c6a09e5f4209ac36605cbec9d7649849ad7b2b8fd748ea1a1d46c91f",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/apple_004.jpg",
+      "file_name": "manual-apple_004.jpg",
+      "source_sha256": "50a844179da47cce33c5f080f6baf866645777f0bbbb8cbbcaaf36672032291d",
+      "encoded_sha256": "50a844179da47cce33c5f080f6baf866645777f0bbbb8cbbcaaf36672032291d",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/apple_005.jpg",
+      "file_name": "manual-apple_005.jpg",
+      "source_sha256": "d3ecaf4ade63b323c6b981831bcdc9bdfb0a2e05d56192e8654a859cf65c7244",
+      "encoded_sha256": "d3ecaf4ade63b323c6b981831bcdc9bdfb0a2e05d56192e8654a859cf65c7244",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_006.jpg",
+      "file_name": "manual-apple_006.jpg",
+      "source_sha256": "2117ff44ef81d937eacbc33d20801c8e5a68b47404ed3e3ccac4d27569f15f46",
+      "encoded_sha256": "2117ff44ef81d937eacbc33d20801c8e5a68b47404ed3e3ccac4d27569f15f46",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/apple_011.jpg",
+      "file_name": "manual-apple_011.jpg",
+      "source_sha256": "a972c433268dd2b13703fcc041ca4a53d2f41ad3da224e29c7e2d838721c1ed7",
+      "encoded_sha256": "a972c433268dd2b13703fcc041ca4a53d2f41ad3da224e29c7e2d838721c1ed7",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/apple_012.jpg",
+      "file_name": "manual-apple_012.jpg",
+      "source_sha256": "6e16e08bcc6ae549c04f269ccaa8a3703015b9540df54d2c7eaa9ab58bf3fe60",
+      "encoded_sha256": "6e16e08bcc6ae549c04f269ccaa8a3703015b9540df54d2c7eaa9ab58bf3fe60",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/apple_013.jpg",
+      "file_name": "manual-apple_013.jpg",
+      "source_sha256": "340877ceab9089af2bf153effde5ce32465d23562dabb732e7d4d902d71f7402",
+      "encoded_sha256": "340877ceab9089af2bf153effde5ce32465d23562dabb732e7d4d902d71f7402",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/apple_014.jpg",
+      "file_name": "manual-apple_014.jpg",
+      "source_sha256": "dba71b39b677e7afa45a27e6d18edc0f6b86684d37942be9f9738e6e34f27ada",
+      "encoded_sha256": "dba71b39b677e7afa45a27e6d18edc0f6b86684d37942be9f9738e6e34f27ada",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/apple_015.jpg",
+      "file_name": "manual-apple_015.jpg",
+      "source_sha256": "f61d04e37e8eac3a13071f712be25ac9b6dabd592fc3e1b392635af34aef8f98",
+      "encoded_sha256": "f61d04e37e8eac3a13071f712be25ac9b6dabd592fc3e1b392635af34aef8f98",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/apple_018.jpg",
+      "file_name": "manual-apple_018.jpg",
+      "source_sha256": "b73c73203c9d858df187cfa63bee50f7e0b12b6c18e922c864ce8e8763866ab9",
+      "encoded_sha256": "b73c73203c9d858df187cfa63bee50f7e0b12b6c18e922c864ce8e8763866ab9",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/apple_020.jpg",
+      "file_name": "manual-apple_020.jpg",
+      "source_sha256": "3e43722480d8f05df955b8d032266b9ab5fe2d2468152e21d76ef8da3df9ec66",
+      "encoded_sha256": "3e43722480d8f05df955b8d032266b9ab5fe2d2468152e21d76ef8da3df9ec66",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/apple_021.jpg",
+      "file_name": "manual-apple_021.jpg",
+      "source_sha256": "74ede85981d5fa404443793a117d810c7da2d5a7cc08eb599da763cb7ade9e29",
+      "encoded_sha256": "74ede85981d5fa404443793a117d810c7da2d5a7cc08eb599da763cb7ade9e29",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/apple_022.jpg",
+      "file_name": "manual-apple_022.jpg",
+      "source_sha256": "f9d7e1f858131b29b7b3c6bf3dff0f0e40337b3f190d7b5a20e2ee93c43bc858",
+      "encoded_sha256": "f9d7e1f858131b29b7b3c6bf3dff0f0e40337b3f190d7b5a20e2ee93c43bc858",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/apple_023.jpg",
+      "file_name": "manual-apple_023.jpg",
+      "source_sha256": "96e1b06db10fa56179f1cbd84391253dfa1d97d0e1aa34a4647eb218a3204d8f",
+      "encoded_sha256": "96e1b06db10fa56179f1cbd84391253dfa1d97d0e1aa34a4647eb218a3204d8f",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/apple_024.jpg",
+      "file_name": "manual-apple_024.jpg",
+      "source_sha256": "59bafe508082c73c496083bcf16f26e39586c755b7d9089011a06d77e74f30bc",
+      "encoded_sha256": "59bafe508082c73c496083bcf16f26e39586c755b7d9089011a06d77e74f30bc",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/apple_025.jpg",
+      "file_name": "manual-apple_025.jpg",
+      "source_sha256": "16be389def0b00cd0f8c1f90ebaca578b89aba594eeb2f24a9f71d462d5f640e",
+      "encoded_sha256": "16be389def0b00cd0f8c1f90ebaca578b89aba594eeb2f24a9f71d462d5f640e",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/apple_026.jpg",
+      "file_name": "manual-apple_026.jpg",
+      "source_sha256": "4b643942a9ff54ce67555bf15315e599a95aa71aeb7b51ed0c888ec25ca6f06b",
+      "encoded_sha256": "4b643942a9ff54ce67555bf15315e599a95aa71aeb7b51ed0c888ec25ca6f06b",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_027.jpg",
+      "file_name": "manual-apple_027.jpg",
+      "source_sha256": "c95153633666c28d02909309fa93b895254f39be5ea955ffe6a913ea59cb95c4",
+      "encoded_sha256": "c95153633666c28d02909309fa93b895254f39be5ea955ffe6a913ea59cb95c4",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_028.jpg",
+      "file_name": "manual-apple_028.jpg",
+      "source_sha256": "4b570201d82609295a870cfc588e59ff35001d0fa3cadf05d7817d12372926a6",
+      "encoded_sha256": "4b570201d82609295a870cfc588e59ff35001d0fa3cadf05d7817d12372926a6",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/apple_030.jpg",
+      "file_name": "manual-apple_030.jpg",
+      "source_sha256": "eb27f9f6035ff6d08774b1a2cccff8de686f393e290c69fd9716ee484439ccc9",
+      "encoded_sha256": "eb27f9f6035ff6d08774b1a2cccff8de686f393e290c69fd9716ee484439ccc9",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/apple_031.jpg",
+      "file_name": "manual-apple_031.jpg",
+      "source_sha256": "5cdd20a92c3646a342bbfef1bc39d81cace2c56c145ac464bef2d46e4b85cf1b",
+      "encoded_sha256": "5cdd20a92c3646a342bbfef1bc39d81cace2c56c145ac464bef2d46e4b85cf1b",
+      "boxes": 7
+    },
+    {
+      "source": "manual/train/apple_032.jpg",
+      "file_name": "manual-apple_032.jpg",
+      "source_sha256": "34825d692cdee274b7925617057f746477df9a6a8d52c08f885cb94b5c6c0f4f",
+      "encoded_sha256": "34825d692cdee274b7925617057f746477df9a6a8d52c08f885cb94b5c6c0f4f",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_033.jpg",
+      "file_name": "manual-apple_033.jpg",
+      "source_sha256": "2d5697983e96d01d073c3b53dfcbda0fec4ec4383b26c8cbc1df5aa51f6881eb",
+      "encoded_sha256": "2d5697983e96d01d073c3b53dfcbda0fec4ec4383b26c8cbc1df5aa51f6881eb",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_034.jpg",
+      "file_name": "manual-apple_034.jpg",
+      "source_sha256": "8639b8ff71bb6733fe02ea9d9bbb261c0bba26eb8478e48002720d04e2506ed0",
+      "encoded_sha256": "8639b8ff71bb6733fe02ea9d9bbb261c0bba26eb8478e48002720d04e2506ed0",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/apple_035.jpg",
+      "file_name": "manual-apple_035.jpg",
+      "source_sha256": "c11387ff3a216961832620185611b7cb11241d0ce06536b80b218d2deafac067",
+      "encoded_sha256": "c11387ff3a216961832620185611b7cb11241d0ce06536b80b218d2deafac067",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/apple_037.jpg",
+      "file_name": "manual-apple_037.jpg",
+      "source_sha256": "c92bb3cad138f009a72590ca5309d50b4b803b38072465bd1203d9bdff47054c",
+      "encoded_sha256": "c92bb3cad138f009a72590ca5309d50b4b803b38072465bd1203d9bdff47054c",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_038.jpg",
+      "file_name": "manual-apple_038.jpg",
+      "source_sha256": "05a9f543d9b1c8f21f220193027c5aaf36c658f4e809a0e782ea5a62e6d0a45b",
+      "encoded_sha256": "05a9f543d9b1c8f21f220193027c5aaf36c658f4e809a0e782ea5a62e6d0a45b",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/apple_040.jpg",
+      "file_name": "manual-apple_040.jpg",
+      "source_sha256": "9ffd55f412b5cd6bbf653b56cfeaa0a537e8c3e3a2b23cb6cc1ee9e385b10588",
+      "encoded_sha256": "9ffd55f412b5cd6bbf653b56cfeaa0a537e8c3e3a2b23cb6cc1ee9e385b10588",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/apple_041.jpeg",
+      "file_name": "manual-apple_041.jpeg",
+      "source_sha256": "d2f06843fa995dd5670edc3ece3ebbb1c82482fd85ffa16ec7f7e11017dcb3ac",
+      "encoded_sha256": "d2f06843fa995dd5670edc3ece3ebbb1c82482fd85ffa16ec7f7e11017dcb3ac",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/apple_043.jpg",
+      "file_name": "manual-apple_043.jpg",
+      "source_sha256": "025068f9239d8d2ce78b3795a30c99e37c0d229543fab324eb71935b4579789c",
+      "encoded_sha256": "025068f9239d8d2ce78b3795a30c99e37c0d229543fab324eb71935b4579789c",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_044.jpg",
+      "file_name": "manual-apple_044.jpg",
+      "source_sha256": "e34c9294a5e8390ba9813d8c34ab09c05c04d457b24edb5d954fd7d1c4d8e694",
+      "encoded_sha256": "e34c9294a5e8390ba9813d8c34ab09c05c04d457b24edb5d954fd7d1c4d8e694",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_045.jpg",
+      "file_name": "manual-apple_045.jpg",
+      "source_sha256": "5ed00987024ece3010648c6baf64600b2484ce46598c98a8d9e3dcf202c000f9",
+      "encoded_sha256": "5ed00987024ece3010648c6baf64600b2484ce46598c98a8d9e3dcf202c000f9",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_046.jpg",
+      "file_name": "manual-apple_046.jpg",
+      "source_sha256": "ad0297ce559a18ee8d87f22bed63178da6c0498bf048a128d1dd097df1f5ef26",
+      "encoded_sha256": "ad0297ce559a18ee8d87f22bed63178da6c0498bf048a128d1dd097df1f5ef26",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_047.jpg",
+      "file_name": "manual-apple_047.jpg",
+      "source_sha256": "daee10b09f902cb5c95ca3278695199e74444511d49dab51447581787765d35e",
+      "encoded_sha256": "daee10b09f902cb5c95ca3278695199e74444511d49dab51447581787765d35e",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/apple_048.jpg",
+      "file_name": "manual-apple_048.jpg",
+      "source_sha256": "8e7d03146c0a7cbf79d78aa41d16ad3650f800b042e310c7015a928802df06cb",
+      "encoded_sha256": "8e7d03146c0a7cbf79d78aa41d16ad3650f800b042e310c7015a928802df06cb",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_049.jpg",
+      "file_name": "manual-apple_049.jpg",
+      "source_sha256": "cccfa2fb5802b05f84c09463e2a5865fbe30c89112981849a41f00b8cae590b7",
+      "encoded_sha256": "cccfa2fb5802b05f84c09463e2a5865fbe30c89112981849a41f00b8cae590b7",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/apple_050.jpeg",
+      "file_name": "manual-apple_050.jpeg",
+      "source_sha256": "d66c7429439dd56321494c973d6d41d079eebf7cb3c251345ff90ed9481f0c5d",
+      "encoded_sha256": "d66c7429439dd56321494c973d6d41d079eebf7cb3c251345ff90ed9481f0c5d",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/background_001.jpg",
+      "file_name": "manual-background_001.jpg",
+      "source_sha256": "452e671c49a24ef9398b79ac36e1c2b5cb3d510bfb5baf0c467f71c9e1338786",
+      "encoded_sha256": "452e671c49a24ef9398b79ac36e1c2b5cb3d510bfb5baf0c467f71c9e1338786",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_002.jpg",
+      "file_name": "manual-background_002.jpg",
+      "source_sha256": "8a845662a4d23a22d90c9f0bc8d6a02bce7add4fca9474afc2570311691f0bdb",
+      "encoded_sha256": "8a845662a4d23a22d90c9f0bc8d6a02bce7add4fca9474afc2570311691f0bdb",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_003.jpg",
+      "file_name": "manual-background_003.jpg",
+      "source_sha256": "d6351b6b376b69b466188348a3423ebe2c0b6fe44ec9c4687d087c4968dc0c03",
+      "encoded_sha256": "d6351b6b376b69b466188348a3423ebe2c0b6fe44ec9c4687d087c4968dc0c03",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_005.jpeg",
+      "file_name": "manual-background_005.jpeg",
+      "source_sha256": "5947fb614624df2a72820547ddda81671dd2da360b8628dfc4f730976e331508",
+      "encoded_sha256": "5947fb614624df2a72820547ddda81671dd2da360b8628dfc4f730976e331508",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_007.jpg",
+      "file_name": "manual-background_007.jpg",
+      "source_sha256": "b9415e36165856adbaca7b8b8af09e1a7a9bc21b4f2d1ad94e647cba92d4be8a",
+      "encoded_sha256": "b9415e36165856adbaca7b8b8af09e1a7a9bc21b4f2d1ad94e647cba92d4be8a",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_008.jpg",
+      "file_name": "manual-background_008.jpg",
+      "source_sha256": "3dc87f9c860c8d28516cb4e46c78975407d0f9951bc1f5a363e995715df2f66b",
+      "encoded_sha256": "3dc87f9c860c8d28516cb4e46c78975407d0f9951bc1f5a363e995715df2f66b",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_010.jpg",
+      "file_name": "manual-background_010.jpg",
+      "source_sha256": "26df6e0ec57c63814d7cb9fe3c23d407296bf7021bf6355e1f596379b7e144a2",
+      "encoded_sha256": "26df6e0ec57c63814d7cb9fe3c23d407296bf7021bf6355e1f596379b7e144a2",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_011.jpg",
+      "file_name": "manual-background_011.jpg",
+      "source_sha256": "10c66f3dafca01994d715d640380c737f3f0c94dca12ea46ff44ab234e6261a3",
+      "encoded_sha256": "10c66f3dafca01994d715d640380c737f3f0c94dca12ea46ff44ab234e6261a3",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_014.jpg",
+      "file_name": "manual-background_014.jpg",
+      "source_sha256": "969a5bbf54379e4648b030073a9dd20c4d52f85e460724432e98ddcdef37e4a5",
+      "encoded_sha256": "969a5bbf54379e4648b030073a9dd20c4d52f85e460724432e98ddcdef37e4a5",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_015.jpg",
+      "file_name": "manual-background_015.jpg",
+      "source_sha256": "570277b197a408cc6b6a6eb705282d922e1e3649cc4f19b4595494fc9cd56dbc",
+      "encoded_sha256": "570277b197a408cc6b6a6eb705282d922e1e3649cc4f19b4595494fc9cd56dbc",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_016.jpg",
+      "file_name": "manual-background_016.jpg",
+      "source_sha256": "7b25b54a3c0d9e7df36e02e0a2d101d7e245b0bf5cfc3265c3c56285bc047b87",
+      "encoded_sha256": "7b25b54a3c0d9e7df36e02e0a2d101d7e245b0bf5cfc3265c3c56285bc047b87",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_018.jpg",
+      "file_name": "manual-background_018.jpg",
+      "source_sha256": "d169ccf1d1734a1ecc24b49283dc3d24698cceca7ded396eb73d5b47c70a8ec6",
+      "encoded_sha256": "d169ccf1d1734a1ecc24b49283dc3d24698cceca7ded396eb73d5b47c70a8ec6",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_019.jpg",
+      "file_name": "manual-background_019.jpg",
+      "source_sha256": "3abd5bcbb2a1d227bb8b8768d6c8692cbcc3d100f5756925c611c48d823383d9",
+      "encoded_sha256": "3abd5bcbb2a1d227bb8b8768d6c8692cbcc3d100f5756925c611c48d823383d9",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_021.jpeg",
+      "file_name": "manual-background_021.jpeg",
+      "source_sha256": "bdd65f556b9e80515b0c1b660c16f9b7e02360e0ae3e514a61b9bce6bbbc3bc6",
+      "encoded_sha256": "bdd65f556b9e80515b0c1b660c16f9b7e02360e0ae3e514a61b9bce6bbbc3bc6",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_022.jpg",
+      "file_name": "manual-background_022.jpg",
+      "source_sha256": "3c3e6e147f12d0f0487f7fa3407752ef15850b667bd979394302e84d56b66101",
+      "encoded_sha256": "3c3e6e147f12d0f0487f7fa3407752ef15850b667bd979394302e84d56b66101",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_023.jpg",
+      "file_name": "manual-background_023.jpg",
+      "source_sha256": "8e03a30671c71cd22ece75f9c14884b8dc77fb652472c0762a66d876fc0e113d",
+      "encoded_sha256": "8e03a30671c71cd22ece75f9c14884b8dc77fb652472c0762a66d876fc0e113d",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_025.jpg",
+      "file_name": "manual-background_025.jpg",
+      "source_sha256": "476ea845e277102d6a22c4453c04f4b0ada0a0079a4da0078f2cd0fbb7a16310",
+      "encoded_sha256": "476ea845e277102d6a22c4453c04f4b0ada0a0079a4da0078f2cd0fbb7a16310",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_027.jpg",
+      "file_name": "manual-background_027.jpg",
+      "source_sha256": "35a5740051e95df79c0a32a03db6f6cc55a53089e3ab873410f135e02c9d7e5c",
+      "encoded_sha256": "35a5740051e95df79c0a32a03db6f6cc55a53089e3ab873410f135e02c9d7e5c",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_028.jpg",
+      "file_name": "manual-background_028.jpg",
+      "source_sha256": "1a30b63b69556c074ca175f617104714d7a724cde119f75ba82c5115d697ecdc",
+      "encoded_sha256": "1a30b63b69556c074ca175f617104714d7a724cde119f75ba82c5115d697ecdc",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_029.jpg",
+      "file_name": "manual-background_029.jpg",
+      "source_sha256": "c06202e0a4cc4c0bfbdab4b726f3c78a74bb1900de0a6894da140f20e539298e",
+      "encoded_sha256": "c06202e0a4cc4c0bfbdab4b726f3c78a74bb1900de0a6894da140f20e539298e",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_031.jpg",
+      "file_name": "manual-background_031.jpg",
+      "source_sha256": "9ddd3d6e34f21bc5b4ba50fcd6f3e315c89e568c3a5422ae215405ca4d388e02",
+      "encoded_sha256": "9ddd3d6e34f21bc5b4ba50fcd6f3e315c89e568c3a5422ae215405ca4d388e02",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_032.jpg",
+      "file_name": "manual-background_032.jpg",
+      "source_sha256": "c37eada02206ef9409c9f951160ebe5dc5b8240c84d1cd67a48f4b4ef0ae0ef0",
+      "encoded_sha256": "c37eada02206ef9409c9f951160ebe5dc5b8240c84d1cd67a48f4b4ef0ae0ef0",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_034.jpg",
+      "file_name": "manual-background_034.jpg",
+      "source_sha256": "c5a8122f030f02f797aefc37621933f76486ddc7d383592d0dcbd26da75b82e1",
+      "encoded_sha256": "c5a8122f030f02f797aefc37621933f76486ddc7d383592d0dcbd26da75b82e1",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_035.jpg",
+      "file_name": "manual-background_035.jpg",
+      "source_sha256": "0a798fa2ccf19b504ac23dc383f4e14e345cdc957f527cc73e7f76e037543626",
+      "encoded_sha256": "0a798fa2ccf19b504ac23dc383f4e14e345cdc957f527cc73e7f76e037543626",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_036.jpg",
+      "file_name": "manual-background_036.jpg",
+      "source_sha256": "b85e2230c2a23092657dddaa97dbedaf16b4664d7daed3efbb75dc6a36a1ad70",
+      "encoded_sha256": "b85e2230c2a23092657dddaa97dbedaf16b4664d7daed3efbb75dc6a36a1ad70",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_037.jpg",
+      "file_name": "manual-background_037.jpg",
+      "source_sha256": "d31a5ba06ff44954d87f8e75f8d1fad4503cbeb4838496be8db3b208f17c8707",
+      "encoded_sha256": "d31a5ba06ff44954d87f8e75f8d1fad4503cbeb4838496be8db3b208f17c8707",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_038.jpg",
+      "file_name": "manual-background_038.jpg",
+      "source_sha256": "e5c896faa1443db2d235e14e8ea2f41cfe1d309fc3f632871bdc564c8247a777",
+      "encoded_sha256": "e5c896faa1443db2d235e14e8ea2f41cfe1d309fc3f632871bdc564c8247a777",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_040.jpg",
+      "file_name": "manual-background_040.jpg",
+      "source_sha256": "f10166dd3ceff22102756a48d9037a746097931d5726c2eea88bb67b11dd1828",
+      "encoded_sha256": "f10166dd3ceff22102756a48d9037a746097931d5726c2eea88bb67b11dd1828",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_041.jpg",
+      "file_name": "manual-background_041.jpg",
+      "source_sha256": "7df30817b79ecbc132700b1505bd1c31e150ca1fe856cfe41282a95a522985b5",
+      "encoded_sha256": "7df30817b79ecbc132700b1505bd1c31e150ca1fe856cfe41282a95a522985b5",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_042.jpg",
+      "file_name": "manual-background_042.jpg",
+      "source_sha256": "80c422d5eb81d26b66be46e18baa405df6dda7982381b74bfa4a0233fe83e1d1",
+      "encoded_sha256": "80c422d5eb81d26b66be46e18baa405df6dda7982381b74bfa4a0233fe83e1d1",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_043.jpeg",
+      "file_name": "manual-background_043.jpeg",
+      "source_sha256": "240443ab19dcb58b8d6d94944cd0acc4d8e31a7554df15b73a2340e74e2e499c",
+      "encoded_sha256": "240443ab19dcb58b8d6d94944cd0acc4d8e31a7554df15b73a2340e74e2e499c",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_045.jpeg",
+      "file_name": "manual-background_045.jpeg",
+      "source_sha256": "60e78bddf2097e9c118a1ee62e550f4f1f22f5234d96b5ea97bbaf8ab3cad0e4",
+      "encoded_sha256": "60e78bddf2097e9c118a1ee62e550f4f1f22f5234d96b5ea97bbaf8ab3cad0e4",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_046.jpg",
+      "file_name": "manual-background_046.jpg",
+      "source_sha256": "00a474e1d25d6e26ca5e8d34892c049dfee86c40c18857290f70a59211f989b0",
+      "encoded_sha256": "00a474e1d25d6e26ca5e8d34892c049dfee86c40c18857290f70a59211f989b0",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_047.jpg",
+      "file_name": "manual-background_047.jpg",
+      "source_sha256": "9dd617186ce2add14e973bedfb23c63271a03450284f931ba17f50c1d534bad1",
+      "encoded_sha256": "9dd617186ce2add14e973bedfb23c63271a03450284f931ba17f50c1d534bad1",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_048.jpg",
+      "file_name": "manual-background_048.jpg",
+      "source_sha256": "63a9cb3e639beac79801c935952a50b9965aab55aafe5c874ac410986ad3ab4d",
+      "encoded_sha256": "63a9cb3e639beac79801c935952a50b9965aab55aafe5c874ac410986ad3ab4d",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/background_050.jpg",
+      "file_name": "manual-background_050.jpg",
+      "source_sha256": "880a190ece649d68cdec47a6af18026988b4e3524d777644f5c8d3e03135e05a",
+      "encoded_sha256": "880a190ece649d68cdec47a6af18026988b4e3524d777644f5c8d3e03135e05a",
+      "boxes": 0
+    },
+    {
+      "source": "manual/train/banana_001.jpg",
+      "file_name": "manual-banana_001.jpg",
+      "source_sha256": "69fd900ff0505a3367a0ffea2fa15eaba42e1bf46efc175df56ac3edcf7ca16e",
+      "encoded_sha256": "69fd900ff0505a3367a0ffea2fa15eaba42e1bf46efc175df56ac3edcf7ca16e",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/banana_002.jpg",
+      "file_name": "manual-banana_002.jpg",
+      "source_sha256": "7a4f82f6d173b15e9e76fdd9acbe52673c99bab55eca221db20e09c66dc24369",
+      "encoded_sha256": "7a4f82f6d173b15e9e76fdd9acbe52673c99bab55eca221db20e09c66dc24369",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_005.jpg",
+      "file_name": "manual-banana_005.jpg",
+      "source_sha256": "b7a3d800f92a8cfdd1265d6791d0d9d2dde665bcaea5544b32bdd2855ef3f743",
+      "encoded_sha256": "b7a3d800f92a8cfdd1265d6791d0d9d2dde665bcaea5544b32bdd2855ef3f743",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/banana_006.jpg",
+      "file_name": "manual-banana_006.jpg",
+      "source_sha256": "14343d0dc91f8217e542b210c93c857fe33bf239f8f622c6ab1c3e4e6de5ae86",
+      "encoded_sha256": "14343d0dc91f8217e542b210c93c857fe33bf239f8f622c6ab1c3e4e6de5ae86",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/banana_008.jpg",
+      "file_name": "manual-banana_008.jpg",
+      "source_sha256": "db4ad6e63eb01589380eb50a30ea9b138e91e968bb1688b1aa0b20f52e39d9f2",
+      "encoded_sha256": "db4ad6e63eb01589380eb50a30ea9b138e91e968bb1688b1aa0b20f52e39d9f2",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/banana_009.jpg",
+      "file_name": "manual-banana_009.jpg",
+      "source_sha256": "4205b9673e02753a68392bce5575f824b9cb7844e2b63290b1a11c2ec735819e",
+      "encoded_sha256": "4205b9673e02753a68392bce5575f824b9cb7844e2b63290b1a11c2ec735819e",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/banana_010.jpeg",
+      "file_name": "manual-banana_010.jpeg",
+      "source_sha256": "83dce81941df54508f563a1f73808cb4023532309fbfcc19db96b59478b4427a",
+      "encoded_sha256": "83dce81941df54508f563a1f73808cb4023532309fbfcc19db96b59478b4427a",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/banana_011.jpg",
+      "file_name": "manual-banana_011.jpg",
+      "source_sha256": "23f45a1890348353029d3b946ef9e1b2ccc58e8845ce7313c5799dad6b5de448",
+      "encoded_sha256": "23f45a1890348353029d3b946ef9e1b2ccc58e8845ce7313c5799dad6b5de448",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/banana_012.jpg",
+      "file_name": "manual-banana_012.jpg",
+      "source_sha256": "d7a3160e8bcdce00901a11b9e9ffa65e8c029ac9673762dd7250fbac3ddf0bcd",
+      "encoded_sha256": "d7a3160e8bcdce00901a11b9e9ffa65e8c029ac9673762dd7250fbac3ddf0bcd",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/banana_013.jpg",
+      "file_name": "manual-banana_013.jpg",
+      "source_sha256": "4359a6e98c9991eed94034fffb04463cd07da51908a8dc6d07f005d41dbe6b0a",
+      "encoded_sha256": "4359a6e98c9991eed94034fffb04463cd07da51908a8dc6d07f005d41dbe6b0a",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/banana_017.jpg",
+      "file_name": "manual-banana_017.jpg",
+      "source_sha256": "fdad5518f3c6be87acbecdd5bc3e0d9a5ba9fcd57719c3ce0c4b348de35fec1d",
+      "encoded_sha256": "fdad5518f3c6be87acbecdd5bc3e0d9a5ba9fcd57719c3ce0c4b348de35fec1d",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/banana_018.jpg",
+      "file_name": "manual-banana_018.jpg",
+      "source_sha256": "4e36f539b9325915ea966aac0e7648a4bf2039b2306dc6bfe999049944efc7ee",
+      "encoded_sha256": "4e36f539b9325915ea966aac0e7648a4bf2039b2306dc6bfe999049944efc7ee",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/banana_019.jpg",
+      "file_name": "manual-banana_019.jpg",
+      "source_sha256": "ab43b347a8ef74efc00cbbe563fd12a606973af8a730b6b8ac2908bb72ef2eb4",
+      "encoded_sha256": "ab43b347a8ef74efc00cbbe563fd12a606973af8a730b6b8ac2908bb72ef2eb4",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/banana_020.jpg",
+      "file_name": "manual-banana_020.jpg",
+      "source_sha256": "efc00d511e0defca347b0121079a0013721570c31abc1750a9e971b5b02a885f",
+      "encoded_sha256": "efc00d511e0defca347b0121079a0013721570c31abc1750a9e971b5b02a885f",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_021.jpg",
+      "file_name": "manual-banana_021.jpg",
+      "source_sha256": "7cd803834507a05f675ef23de9770c1e9c98388275a9c6acb9b3d3736c156803",
+      "encoded_sha256": "7cd803834507a05f675ef23de9770c1e9c98388275a9c6acb9b3d3736c156803",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/banana_022.jpg",
+      "file_name": "manual-banana_022.jpg",
+      "source_sha256": "0b47a6fe426e4793ea82bc35074f0805198d41b8a3523ea7f58f250997720e25",
+      "encoded_sha256": "0b47a6fe426e4793ea82bc35074f0805198d41b8a3523ea7f58f250997720e25",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/banana_023.jpg",
+      "file_name": "manual-banana_023.jpg",
+      "source_sha256": "bf960f2a47a9497572cd0403be848bc691dfee003bb6e36ee0b33afaa6c4e590",
+      "encoded_sha256": "bf960f2a47a9497572cd0403be848bc691dfee003bb6e36ee0b33afaa6c4e590",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/banana_024.jpg",
+      "file_name": "manual-banana_024.jpg",
+      "source_sha256": "e67412e06c1c9aca4281c7c03a75dd6f9450798115169b44246f24df09069116",
+      "encoded_sha256": "e67412e06c1c9aca4281c7c03a75dd6f9450798115169b44246f24df09069116",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/banana_025.jpg",
+      "file_name": "manual-banana_025.jpg",
+      "source_sha256": "2fe45a1bec07bc86ec7f65e310978b33bc62e9b5e4a66d28fe54609a17774429",
+      "encoded_sha256": "2fe45a1bec07bc86ec7f65e310978b33bc62e9b5e4a66d28fe54609a17774429",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/banana_028.jpg",
+      "file_name": "manual-banana_028.jpg",
+      "source_sha256": "58275f93a4bde7332379a39ce0a3d5c0b1268b699c82bd2f8a621c8df7fa7410",
+      "encoded_sha256": "58275f93a4bde7332379a39ce0a3d5c0b1268b699c82bd2f8a621c8df7fa7410",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_029.jpg",
+      "file_name": "manual-banana_029.jpg",
+      "source_sha256": "660147f911b821200fa39917e2b87173f53809bb6fc91c141ec5cb788a68fc81",
+      "encoded_sha256": "660147f911b821200fa39917e2b87173f53809bb6fc91c141ec5cb788a68fc81",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_030.jpeg",
+      "file_name": "manual-banana_030.jpeg",
+      "source_sha256": "d6a27893855ae7a718f5fd07abd56351beb816186d18a11afd118637b6e6b0e3",
+      "encoded_sha256": "d6a27893855ae7a718f5fd07abd56351beb816186d18a11afd118637b6e6b0e3",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_032.jpg",
+      "file_name": "manual-banana_032.jpg",
+      "source_sha256": "22729af4e252817f4c2a2597e9fb03cf4a232e4403847e66404751e1b667d8be",
+      "encoded_sha256": "22729af4e252817f4c2a2597e9fb03cf4a232e4403847e66404751e1b667d8be",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_033.jpg",
+      "file_name": "manual-banana_033.jpg",
+      "source_sha256": "fadd2de40d902b663347167b3449083ac910635ce5ab3dff8140cb4050e56d35",
+      "encoded_sha256": "fadd2de40d902b663347167b3449083ac910635ce5ab3dff8140cb4050e56d35",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_034.jpg",
+      "file_name": "manual-banana_034.jpg",
+      "source_sha256": "03d4f577076f501ba0bbd3a3c0cec51a341a174609148330eab26aa74e263516",
+      "encoded_sha256": "03d4f577076f501ba0bbd3a3c0cec51a341a174609148330eab26aa74e263516",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_035.jpg",
+      "file_name": "manual-banana_035.jpg",
+      "source_sha256": "6c56d6806eabdf03fb28f45e752eab6ee2e488516dc82e6b21f094c91f357c14",
+      "encoded_sha256": "6c56d6806eabdf03fb28f45e752eab6ee2e488516dc82e6b21f094c91f357c14",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_036.jpg",
+      "file_name": "manual-banana_036.jpg",
+      "source_sha256": "62c4e2f1468d535551706f5a4f4bff67cfb45cb7a693ceb4c3f5b112256c6457",
+      "encoded_sha256": "62c4e2f1468d535551706f5a4f4bff67cfb45cb7a693ceb4c3f5b112256c6457",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_038.jpg",
+      "file_name": "manual-banana_038.jpg",
+      "source_sha256": "131fe77b2e85aaf1c51862aeb923567633743e59e092f0fb88887893924099fc",
+      "encoded_sha256": "131fe77b2e85aaf1c51862aeb923567633743e59e092f0fb88887893924099fc",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_041.jpg",
+      "file_name": "manual-banana_041.jpg",
+      "source_sha256": "7590a0ae5434370eaaa8e1e57a195610c6f5364876a7d06180efe095e0dae874",
+      "encoded_sha256": "7590a0ae5434370eaaa8e1e57a195610c6f5364876a7d06180efe095e0dae874",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/banana_042.jpg",
+      "file_name": "manual-banana_042.jpg",
+      "source_sha256": "a01396d5b5e6b97891d744ddb53ab757bf1065bf87cfb024562addcf1976ad50",
+      "encoded_sha256": "a01396d5b5e6b97891d744ddb53ab757bf1065bf87cfb024562addcf1976ad50",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_044.jpeg",
+      "file_name": "manual-banana_044.jpeg",
+      "source_sha256": "d325a5a1e06dc1bf006f5fd1c237d239d2113f28fe4a7f781c4de9d274b91f44",
+      "encoded_sha256": "d325a5a1e06dc1bf006f5fd1c237d239d2113f28fe4a7f781c4de9d274b91f44",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_045.jpeg",
+      "file_name": "manual-banana_045.jpeg",
+      "source_sha256": "2adc6bbb8efc701d75dea71ee5419e01bebafedb498f433955c2090fbf144f12",
+      "encoded_sha256": "2adc6bbb8efc701d75dea71ee5419e01bebafedb498f433955c2090fbf144f12",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_047.jpg",
+      "file_name": "manual-banana_047.jpg",
+      "source_sha256": "b8bd81e7ae29f51030f7120848d1465c1649c2d0cf1cda3a3be8ab221eac41c3",
+      "encoded_sha256": "b8bd81e7ae29f51030f7120848d1465c1649c2d0cf1cda3a3be8ab221eac41c3",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_048.jpg",
+      "file_name": "manual-banana_048.jpg",
+      "source_sha256": "77f41be31501ce156fe49404c74ca098d4862b595fb1c98f257232ee4c0b0bcb",
+      "encoded_sha256": "77f41be31501ce156fe49404c74ca098d4862b595fb1c98f257232ee4c0b0bcb",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/banana_050.jpg",
+      "file_name": "manual-banana_050.jpg",
+      "source_sha256": "20d0d90c41ca6d21a0f38b9af2db699bdfaa2f2e1e137f05a398e21fc498f3dd",
+      "encoded_sha256": "20d0d90c41ca6d21a0f38b9af2db699bdfaa2f2e1e137f05a398e21fc498f3dd",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/mixed_new_001.jpeg",
+      "file_name": "manual-mixed_new_001.jpeg",
+      "source_sha256": "b5e9cff618209522b14498ef6bdf13b9f25b8b449fdf660691fbf53a015b9164",
+      "encoded_sha256": "b5e9cff618209522b14498ef6bdf13b9f25b8b449fdf660691fbf53a015b9164",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/mixed_new_002.jpeg",
+      "file_name": "manual-mixed_new_002.jpeg",
+      "source_sha256": "4935de99d223e382f14b99ad77f64ed600e6eb6dfdba98d0d08b14d6c735ca38",
+      "encoded_sha256": "4935de99d223e382f14b99ad77f64ed600e6eb6dfdba98d0d08b14d6c735ca38",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/mixed_new_003.jpeg",
+      "file_name": "manual-mixed_new_003.jpeg",
+      "source_sha256": "40c488d4c9ad86ad70f8f1f7d125bfa7f701224a0dc398f2749bff46b917c88e",
+      "encoded_sha256": "40c488d4c9ad86ad70f8f1f7d125bfa7f701224a0dc398f2749bff46b917c88e",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/mixed_new_004.jpeg",
+      "file_name": "manual-mixed_new_004.jpeg",
+      "source_sha256": "61deb82568f391408f2ee65e474af083a0b8cc0159718cdc2087da415ad220a2",
+      "encoded_sha256": "61deb82568f391408f2ee65e474af083a0b8cc0159718cdc2087da415ad220a2",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/mixed_new_005.jpeg",
+      "file_name": "manual-mixed_new_005.jpeg",
+      "source_sha256": "77985dc85b776d49b9fde4a2540599e551040f5241e6ffad9913479a4a6fd94b",
+      "encoded_sha256": "77985dc85b776d49b9fde4a2540599e551040f5241e6ffad9913479a4a6fd94b",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/mixed_new_006.jpeg",
+      "file_name": "manual-mixed_new_006.jpeg",
+      "source_sha256": "4077271b25e662fc5d71a376a2803088502211484ade75fb15029369347b23e9",
+      "encoded_sha256": "4077271b25e662fc5d71a376a2803088502211484ade75fb15029369347b23e9",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/mixed_new_007.jpeg",
+      "file_name": "manual-mixed_new_007.jpeg",
+      "source_sha256": "6f86d9d5dd37683d215535dc0466f688b58357a2d0053d8b5f6d4c9610763bf4",
+      "encoded_sha256": "6f86d9d5dd37683d215535dc0466f688b58357a2d0053d8b5f6d4c9610763bf4",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/mixed_new_008.jpeg",
+      "file_name": "manual-mixed_new_008.jpeg",
+      "source_sha256": "b2ee90544c35fc08b91da69a44fdf525efa12e491a43686780198edb54ee0069",
+      "encoded_sha256": "b2ee90544c35fc08b91da69a44fdf525efa12e491a43686780198edb54ee0069",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/mixed_new_009.jpeg",
+      "file_name": "manual-mixed_new_009.jpeg",
+      "source_sha256": "4ecc1f40bec7c41d58c796fee12fd283b73f53675874d0a91219690ccfcd6bba",
+      "encoded_sha256": "4ecc1f40bec7c41d58c796fee12fd283b73f53675874d0a91219690ccfcd6bba",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/mixed_new_010.jpeg",
+      "file_name": "manual-mixed_new_010.jpeg",
+      "source_sha256": "c1234312da4ce3b7b0a2f0d444aede6ebc2b98b2b27455f12f2de748ce510239",
+      "encoded_sha256": "c1234312da4ce3b7b0a2f0d444aede6ebc2b98b2b27455f12f2de748ce510239",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/mixed_new_011.jpeg",
+      "file_name": "manual-mixed_new_011.jpeg",
+      "source_sha256": "1d7312e394d656e04e18bb8ec5078f520b83849e28510934d150c5e785cc76de",
+      "encoded_sha256": "1d7312e394d656e04e18bb8ec5078f520b83849e28510934d150c5e785cc76de",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/orange_001.jpg",
+      "file_name": "manual-orange_001.jpg",
+      "source_sha256": "58191bdf8d1f3104fc5d9da7ac6cd1834dbbf46640e3772b232010fac6cd50a6",
+      "encoded_sha256": "58191bdf8d1f3104fc5d9da7ac6cd1834dbbf46640e3772b232010fac6cd50a6",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/orange_002.jpg",
+      "file_name": "manual-orange_002.jpg",
+      "source_sha256": "87b2c58189b6c90a426a1a09ee3baf6c7014788b6e1197f9b74f799e2f85dd5e",
+      "encoded_sha256": "87b2c58189b6c90a426a1a09ee3baf6c7014788b6e1197f9b74f799e2f85dd5e",
+      "boxes": 7
+    },
+    {
+      "source": "manual/train/orange_004.jpg",
+      "file_name": "manual-orange_004.jpg",
+      "source_sha256": "47e6ff2fa606a9d36bdcaf848b6df38477913175f6b0e05072e6a678750eda7c",
+      "encoded_sha256": "47e6ff2fa606a9d36bdcaf848b6df38477913175f6b0e05072e6a678750eda7c",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/orange_005.jpg",
+      "file_name": "manual-orange_005.jpg",
+      "source_sha256": "4c8af663c84e1b097774b33c37ad080cf85b247eb4cd5ffa2f927003a9e2a2c1",
+      "encoded_sha256": "4c8af663c84e1b097774b33c37ad080cf85b247eb4cd5ffa2f927003a9e2a2c1",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/orange_009.jpg",
+      "file_name": "manual-orange_009.jpg",
+      "source_sha256": "8c3595dd8b239d97575815dbfe6785ab12d3a4564eb4db28e3addfd244d8407c",
+      "encoded_sha256": "8c3595dd8b239d97575815dbfe6785ab12d3a4564eb4db28e3addfd244d8407c",
+      "boxes": 8
+    },
+    {
+      "source": "manual/train/orange_010.jpg",
+      "file_name": "manual-orange_010.jpg",
+      "source_sha256": "a60ccd492a33299a7d4d9942343f1cf3647c71ca57fe4047f8e1ba577c1bcc27",
+      "encoded_sha256": "a60ccd492a33299a7d4d9942343f1cf3647c71ca57fe4047f8e1ba577c1bcc27",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/orange_011.jpg",
+      "file_name": "manual-orange_011.jpg",
+      "source_sha256": "f9d355a73f6343c194582d173466e0886c6463db210977283ac1b4a6df459765",
+      "encoded_sha256": "f9d355a73f6343c194582d173466e0886c6463db210977283ac1b4a6df459765",
+      "boxes": 7
+    },
+    {
+      "source": "manual/train/orange_012.jpg",
+      "file_name": "manual-orange_012.jpg",
+      "source_sha256": "bd0d044de9b8126a170f786c4e3b78138cbc08db61e7f91f14f78354c7441584",
+      "encoded_sha256": "bd0d044de9b8126a170f786c4e3b78138cbc08db61e7f91f14f78354c7441584",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/orange_013.jpg",
+      "file_name": "manual-orange_013.jpg",
+      "source_sha256": "f81db952ca4716bbabdf89c162c26467b4325fd80a1debc56a84ad83aafd82e7",
+      "encoded_sha256": "f81db952ca4716bbabdf89c162c26467b4325fd80a1debc56a84ad83aafd82e7",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/orange_014.jpg",
+      "file_name": "manual-orange_014.jpg",
+      "source_sha256": "c98a8348ea07d5e9e2975dd8a82a041e68bedb15206109d3a12c054da0b7d7f1",
+      "encoded_sha256": "c98a8348ea07d5e9e2975dd8a82a041e68bedb15206109d3a12c054da0b7d7f1",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/orange_015.jpg",
+      "file_name": "manual-orange_015.jpg",
+      "source_sha256": "85b3377c9762c3edbfe60b42ec27ab4468a178295dba11db8f48fc2e05edd16f",
+      "encoded_sha256": "85b3377c9762c3edbfe60b42ec27ab4468a178295dba11db8f48fc2e05edd16f",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/orange_016.jpg",
+      "file_name": "manual-orange_016.jpg",
+      "source_sha256": "55251fb9fc65d12b89afcaf457e1b00056bdeae46483a3ebe7b516e93bf28719",
+      "encoded_sha256": "55251fb9fc65d12b89afcaf457e1b00056bdeae46483a3ebe7b516e93bf28719",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/orange_018.png",
+      "file_name": "manual-orange_018.png",
+      "source_sha256": "7849fd61f4a059b9703bbd7a61018acf09d0844f524e32cb13262743a126e8a4",
+      "encoded_sha256": "7849fd61f4a059b9703bbd7a61018acf09d0844f524e32cb13262743a126e8a4",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/orange_020.jpg",
+      "file_name": "manual-orange_020.jpg",
+      "source_sha256": "ce4adcb3c44408d8dc5330e27e7e5eda1407b0b2ca6eabb8f6bcb45fafe61f38",
+      "encoded_sha256": "ce4adcb3c44408d8dc5330e27e7e5eda1407b0b2ca6eabb8f6bcb45fafe61f38",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/orange_021.jpg",
+      "file_name": "manual-orange_021.jpg",
+      "source_sha256": "0d1d5c480d916280ba18d09866c0fc2fe43e618b91f1fa9441a0437ec56ec6d2",
+      "encoded_sha256": "0d1d5c480d916280ba18d09866c0fc2fe43e618b91f1fa9441a0437ec56ec6d2",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/orange_022.jpg",
+      "file_name": "manual-orange_022.jpg",
+      "source_sha256": "9ae6c577ee4f84defc6d9c0ac49d5edaef8128b5ecea7856fb35a9bf349d89e0",
+      "encoded_sha256": "9ae6c577ee4f84defc6d9c0ac49d5edaef8128b5ecea7856fb35a9bf349d89e0",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/orange_024.jpg",
+      "file_name": "manual-orange_024.jpg",
+      "source_sha256": "d5255360764a967b2625beb0604c59c04f0e0c3461552a11147fe1cf433fcddd",
+      "encoded_sha256": "d5255360764a967b2625beb0604c59c04f0e0c3461552a11147fe1cf433fcddd",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/orange_026.jpg",
+      "file_name": "manual-orange_026.jpg",
+      "source_sha256": "2385fdf0281a0ecde86e4a88d381e4b78e3419824ab14ae20ed332cd9a2c63e6",
+      "encoded_sha256": "2385fdf0281a0ecde86e4a88d381e4b78e3419824ab14ae20ed332cd9a2c63e6",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/orange_027.jpg",
+      "file_name": "manual-orange_027.jpg",
+      "source_sha256": "fdca55aee07b3838defcb079958d655d06ff7072c4107f515d9a4fe4ed1d9cdf",
+      "encoded_sha256": "fdca55aee07b3838defcb079958d655d06ff7072c4107f515d9a4fe4ed1d9cdf",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/orange_028.jpg",
+      "file_name": "manual-orange_028.jpg",
+      "source_sha256": "446c67b8cae03308edef6396d2256a775023d57563cd77e040980e0c32d5043a",
+      "encoded_sha256": "446c67b8cae03308edef6396d2256a775023d57563cd77e040980e0c32d5043a",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/orange_029.jpg",
+      "file_name": "manual-orange_029.jpg",
+      "source_sha256": "5d29e2a9e231be8e3bebd95908dc314acaa88d7aef681bd6fbd15d7256c04f50",
+      "encoded_sha256": "5d29e2a9e231be8e3bebd95908dc314acaa88d7aef681bd6fbd15d7256c04f50",
+      "boxes": 7
+    },
+    {
+      "source": "manual/train/orange_031.jpg",
+      "file_name": "manual-orange_031.jpg",
+      "source_sha256": "f5c991bc030f4b32568f100f889bdd0b63a660f56f07db5542a1d1ecc285f793",
+      "encoded_sha256": "f5c991bc030f4b32568f100f889bdd0b63a660f56f07db5542a1d1ecc285f793",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/orange_032.jpg",
+      "file_name": "manual-orange_032.jpg",
+      "source_sha256": "ba7f7ef1817d3eff7ae7d9fcf446d330056207a701398ec72c34371fdae72aaa",
+      "encoded_sha256": "ba7f7ef1817d3eff7ae7d9fcf446d330056207a701398ec72c34371fdae72aaa",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/orange_033.jpg",
+      "file_name": "manual-orange_033.jpg",
+      "source_sha256": "8f766919ea70b074631915386ac79670ab57d3af8f30b609837e9598e1ca9f10",
+      "encoded_sha256": "8f766919ea70b074631915386ac79670ab57d3af8f30b609837e9598e1ca9f10",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/orange_034.jpg",
+      "file_name": "manual-orange_034.jpg",
+      "source_sha256": "4d6b2a7288a3fe7caa1cc07908e3e7a614d077dac44fe4a3386a18d2d9ddb3de",
+      "encoded_sha256": "4d6b2a7288a3fe7caa1cc07908e3e7a614d077dac44fe4a3386a18d2d9ddb3de",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/orange_036.jpg",
+      "file_name": "manual-orange_036.jpg",
+      "source_sha256": "7887df42e8fd11db2133929df7ba9dee5e9fc49d42d6267eeac7a288f876ebe0",
+      "encoded_sha256": "7887df42e8fd11db2133929df7ba9dee5e9fc49d42d6267eeac7a288f876ebe0",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/orange_037.jpg",
+      "file_name": "manual-orange_037.jpg",
+      "source_sha256": "c04c82b4a7c045e3c289d927da11cbfd54abf58016f593b4aaf10d1e0002bb05",
+      "encoded_sha256": "c04c82b4a7c045e3c289d927da11cbfd54abf58016f593b4aaf10d1e0002bb05",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/orange_038.jpg",
+      "file_name": "manual-orange_038.jpg",
+      "source_sha256": "32e7edc84e321077a2757101827ca280bf80a40d070c3430819d530193ba103d",
+      "encoded_sha256": "32e7edc84e321077a2757101827ca280bf80a40d070c3430819d530193ba103d",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/orange_040.jpg",
+      "file_name": "manual-orange_040.jpg",
+      "source_sha256": "e6af2b90f149c2fd8ce21b78336de26799785882d480c48ead10d9bb95ce5f1d",
+      "encoded_sha256": "e6af2b90f149c2fd8ce21b78336de26799785882d480c48ead10d9bb95ce5f1d",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/orange_041.jpg",
+      "file_name": "manual-orange_041.jpg",
+      "source_sha256": "3c01f44f3b6ea59efcc5a3c18ed617bc4a2863594af0e0e28e55327de68a35ac",
+      "encoded_sha256": "3c01f44f3b6ea59efcc5a3c18ed617bc4a2863594af0e0e28e55327de68a35ac",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/orange_042.jpg",
+      "file_name": "manual-orange_042.jpg",
+      "source_sha256": "07d9896f52826badbf1cf7044f287c72e2c52bc7b1da95f2ba6cffc5aea0dfdf",
+      "encoded_sha256": "07d9896f52826badbf1cf7044f287c72e2c52bc7b1da95f2ba6cffc5aea0dfdf",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/orange_043.jpeg",
+      "file_name": "manual-orange_043.jpeg",
+      "source_sha256": "3b63387827469079e702830f455a192b31c23cea836e4e5c65c8f506eca81e69",
+      "encoded_sha256": "3b63387827469079e702830f455a192b31c23cea836e4e5c65c8f506eca81e69",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/orange_044.jpg",
+      "file_name": "manual-orange_044.jpg",
+      "source_sha256": "7b7e267520aa1bf2b805b78ddadb7977680d0284cda0ae8c7ab487bddfd33394",
+      "encoded_sha256": "7b7e267520aa1bf2b805b78ddadb7977680d0284cda0ae8c7ab487bddfd33394",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/orange_045.jpg",
+      "file_name": "manual-orange_045.jpg",
+      "source_sha256": "a5183b9b1dfdb3ce8fe67cf737706978384e84cc8da11318816100cd23ddd17e",
+      "encoded_sha256": "a5183b9b1dfdb3ce8fe67cf737706978384e84cc8da11318816100cd23ddd17e",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/orange_046.jpg",
+      "file_name": "manual-orange_046.jpg",
+      "source_sha256": "1652a52e23fc399cc1d8fa8add005eadb681dfce7ec1517f07927156421c1db6",
+      "encoded_sha256": "1652a52e23fc399cc1d8fa8add005eadb681dfce7ec1517f07927156421c1db6",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/orange_048.jpg",
+      "file_name": "manual-orange_048.jpg",
+      "source_sha256": "dceb0f13ea19083a35a33848071969b4619d305e8af3dabc22076b8256f6bee2",
+      "encoded_sha256": "dceb0f13ea19083a35a33848071969b4619d305e8af3dabc22076b8256f6bee2",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/orange_050.jpg",
+      "file_name": "manual-orange_050.jpg",
+      "source_sha256": "361fd7a7e11fc86ea50bb43c52d3bed5c6d85eac2e85a1b7234f38f79ac004ad",
+      "encoded_sha256": "361fd7a7e11fc86ea50bb43c52d3bed5c6d85eac2e85a1b7234f38f79ac004ad",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_002.jpg",
+      "file_name": "manual-pear_002.jpg",
+      "source_sha256": "b12e0ea0233cb7b5e4de685936780b589989b5d148cb1d8d5952b56ed68ee282",
+      "encoded_sha256": "b12e0ea0233cb7b5e4de685936780b589989b5d148cb1d8d5952b56ed68ee282",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_003.jpg",
+      "file_name": "manual-pear_003.jpg",
+      "source_sha256": "4742fc86142114a6a0baf3d757b010e2b40afee8264fb66fef2334975387af2c",
+      "encoded_sha256": "4742fc86142114a6a0baf3d757b010e2b40afee8264fb66fef2334975387af2c",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/pear_005.jpg",
+      "file_name": "manual-pear_005.jpg",
+      "source_sha256": "b17abf77f90fd11e85b6fd206deec25a1d3bedbea133d46501f25a05398c7099",
+      "encoded_sha256": "b17abf77f90fd11e85b6fd206deec25a1d3bedbea133d46501f25a05398c7099",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/pear_006.jpg",
+      "file_name": "manual-pear_006.jpg",
+      "source_sha256": "450741fbd59d9acf0a9970cd7a1949e9bccd0fe277272bac7428ab7baf4ca37d",
+      "encoded_sha256": "450741fbd59d9acf0a9970cd7a1949e9bccd0fe277272bac7428ab7baf4ca37d",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_008.jpg",
+      "file_name": "manual-pear_008.jpg",
+      "source_sha256": "d5277a024156a8caffd44dfa860eb93534136ceb1b71731527f6c780ecab288d",
+      "encoded_sha256": "d5277a024156a8caffd44dfa860eb93534136ceb1b71731527f6c780ecab288d",
+      "boxes": 8
+    },
+    {
+      "source": "manual/train/pear_009.jpg",
+      "file_name": "manual-pear_009.jpg",
+      "source_sha256": "54c1e5553ff0c483d0b6b71158f57bd545c79e02c6ca41af5ea9a208c02a7353",
+      "encoded_sha256": "54c1e5553ff0c483d0b6b71158f57bd545c79e02c6ca41af5ea9a208c02a7353",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_012.png",
+      "file_name": "manual-pear_012.png",
+      "source_sha256": "2463053c53644fbc07dcd5db63f0dec7258c24da4b8ad90bccac46b4a4ffdcc8",
+      "encoded_sha256": "2463053c53644fbc07dcd5db63f0dec7258c24da4b8ad90bccac46b4a4ffdcc8",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/pear_013.jpg",
+      "file_name": "manual-pear_013.jpg",
+      "source_sha256": "4e1b8c5b2760116137d24de25bac01af63fd886d280b96433e31541f2ecbf8b3",
+      "encoded_sha256": "4e1b8c5b2760116137d24de25bac01af63fd886d280b96433e31541f2ecbf8b3",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/pear_014.jpg",
+      "file_name": "manual-pear_014.jpg",
+      "source_sha256": "e0ec048c95b9973b8d0831a302053725695830de3b34148f2736ebbd5e2da302",
+      "encoded_sha256": "e0ec048c95b9973b8d0831a302053725695830de3b34148f2736ebbd5e2da302",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_015.jpg",
+      "file_name": "manual-pear_015.jpg",
+      "source_sha256": "46cf2bffc340420fe103597cdf3c5ea698b6b6f341ed07f77050c67f2fbba877",
+      "encoded_sha256": "46cf2bffc340420fe103597cdf3c5ea698b6b6f341ed07f77050c67f2fbba877",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/pear_016.jpg",
+      "file_name": "manual-pear_016.jpg",
+      "source_sha256": "56ada6794bda960cc2c3abe948d70b79a10b245539cc2e4a9d3d1b260f1ded82",
+      "encoded_sha256": "56ada6794bda960cc2c3abe948d70b79a10b245539cc2e4a9d3d1b260f1ded82",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/pear_017.jpg",
+      "file_name": "manual-pear_017.jpg",
+      "source_sha256": "adaaec1dea72b86e641ee39422c5c578ad99581115fb5f6259b7deeb1827322c",
+      "encoded_sha256": "adaaec1dea72b86e641ee39422c5c578ad99581115fb5f6259b7deeb1827322c",
+      "boxes": 10
+    },
+    {
+      "source": "manual/train/pear_019.jpg",
+      "file_name": "manual-pear_019.jpg",
+      "source_sha256": "f4c9864d95f032d9e1bcba161017f756fb7d609d26dce0f7e37e5d8ef994beb8",
+      "encoded_sha256": "f4c9864d95f032d9e1bcba161017f756fb7d609d26dce0f7e37e5d8ef994beb8",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_020.jpg",
+      "file_name": "manual-pear_020.jpg",
+      "source_sha256": "9fd04e8355a6cf2136e8213e0aea9d27f13d5adef2800fde02a86db381a8c23a",
+      "encoded_sha256": "9fd04e8355a6cf2136e8213e0aea9d27f13d5adef2800fde02a86db381a8c23a",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_021.jpg",
+      "file_name": "manual-pear_021.jpg",
+      "source_sha256": "a7cdeda73858ff03537fc73645e2a73c3469709b518d08b3b3030fc43ef2dba1",
+      "encoded_sha256": "a7cdeda73858ff03537fc73645e2a73c3469709b518d08b3b3030fc43ef2dba1",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_022.jpeg",
+      "file_name": "manual-pear_022.jpeg",
+      "source_sha256": "3df9bbc0aca7d0f10d65e0d5034041e361f2b0cc2ff880a4b3236561da51f62d",
+      "encoded_sha256": "3df9bbc0aca7d0f10d65e0d5034041e361f2b0cc2ff880a4b3236561da51f62d",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/pear_023.jpg",
+      "file_name": "manual-pear_023.jpg",
+      "source_sha256": "19c4680559a43ca34eb089b72424588570ac42af10aac59b093d5243e0903375",
+      "encoded_sha256": "19c4680559a43ca34eb089b72424588570ac42af10aac59b093d5243e0903375",
+      "boxes": 4
+    },
+    {
+      "source": "manual/train/pear_024.jpg",
+      "file_name": "manual-pear_024.jpg",
+      "source_sha256": "e00c8288828c9de90055d15741c92ecd349b3062877696d5c9d1ac5902782056",
+      "encoded_sha256": "e00c8288828c9de90055d15741c92ecd349b3062877696d5c9d1ac5902782056",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_027.jpg",
+      "file_name": "manual-pear_027.jpg",
+      "source_sha256": "db92a48e0082e0bc3efa8b0a143ace4beaa3939e07ba2385a271167aa410bc11",
+      "encoded_sha256": "db92a48e0082e0bc3efa8b0a143ace4beaa3939e07ba2385a271167aa410bc11",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/pear_028.jpg",
+      "file_name": "manual-pear_028.jpg",
+      "source_sha256": "09eaa854232b1369805a0e37b1ec43492f89d115b2b0a44cd4a334e0aa11b85d",
+      "encoded_sha256": "09eaa854232b1369805a0e37b1ec43492f89d115b2b0a44cd4a334e0aa11b85d",
+      "boxes": 12
+    },
+    {
+      "source": "manual/train/pear_030.jpg",
+      "file_name": "manual-pear_030.jpg",
+      "source_sha256": "6be0831d7ef4a25722568a3b0c30bd3c261e8f2c3212fa4c2ac5441dea6e211f",
+      "encoded_sha256": "6be0831d7ef4a25722568a3b0c30bd3c261e8f2c3212fa4c2ac5441dea6e211f",
+      "boxes": 10
+    },
+    {
+      "source": "manual/train/pear_031.jpg",
+      "file_name": "manual-pear_031.jpg",
+      "source_sha256": "8c28af79fa1a2c440d28616ff845e13873ae88fac48388c99bcec780fa6f93f6",
+      "encoded_sha256": "8c28af79fa1a2c440d28616ff845e13873ae88fac48388c99bcec780fa6f93f6",
+      "boxes": 24
+    },
+    {
+      "source": "manual/train/pear_032.jpg",
+      "file_name": "manual-pear_032.jpg",
+      "source_sha256": "2ebbf7ff465860a0cf0d8dfabc78e7866f4cd4e6a84463df86ee1ed6dbccf5bb",
+      "encoded_sha256": "2ebbf7ff465860a0cf0d8dfabc78e7866f4cd4e6a84463df86ee1ed6dbccf5bb",
+      "boxes": 11
+    },
+    {
+      "source": "manual/train/pear_033.jpeg",
+      "file_name": "manual-pear_033.jpeg",
+      "source_sha256": "e95c5529708b87ac2c6bb0235bf5c246221740055e515c8fa5d76500b23ffe36",
+      "encoded_sha256": "e95c5529708b87ac2c6bb0235bf5c246221740055e515c8fa5d76500b23ffe36",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/pear_035.jpg",
+      "file_name": "manual-pear_035.jpg",
+      "source_sha256": "54ba6cc4ccc35f4c26e1e288ca7b7f433fc8262e01905549368f6871c8dd9367",
+      "encoded_sha256": "54ba6cc4ccc35f4c26e1e288ca7b7f433fc8262e01905549368f6871c8dd9367",
+      "boxes": 8
+    },
+    {
+      "source": "manual/train/pear_036.jpg",
+      "file_name": "manual-pear_036.jpg",
+      "source_sha256": "edd4c94b971286d42b0ae990c8147d4f75302a5d00e938829275085fd7d9f507",
+      "encoded_sha256": "edd4c94b971286d42b0ae990c8147d4f75302a5d00e938829275085fd7d9f507",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/pear_038.jpg",
+      "file_name": "manual-pear_038.jpg",
+      "source_sha256": "5cf2666504fa87f1d2d9461845c4df375706cee406953cecd4d44369f2320223",
+      "encoded_sha256": "5cf2666504fa87f1d2d9461845c4df375706cee406953cecd4d44369f2320223",
+      "boxes": 6
+    },
+    {
+      "source": "manual/train/pear_039.jpg",
+      "file_name": "manual-pear_039.jpg",
+      "source_sha256": "62e6e20739ac49e0da49eecca32c4fb344e89f84c4f876f7148adef19596c967",
+      "encoded_sha256": "62e6e20739ac49e0da49eecca32c4fb344e89f84c4f876f7148adef19596c967",
+      "boxes": 3
+    },
+    {
+      "source": "manual/train/pear_040.jpg",
+      "file_name": "manual-pear_040.jpg",
+      "source_sha256": "9a1daaf26137a6c63594542bb315ac0581e87d325beb0130df20fe227d53b304",
+      "encoded_sha256": "9a1daaf26137a6c63594542bb315ac0581e87d325beb0130df20fe227d53b304",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/pear_041.jpg",
+      "file_name": "manual-pear_041.jpg",
+      "source_sha256": "47d92e4af6d2e879bad3fda509f8b6864da7ce340b2f4ba4bd0da61e9c07ae20",
+      "encoded_sha256": "47d92e4af6d2e879bad3fda509f8b6864da7ce340b2f4ba4bd0da61e9c07ae20",
+      "boxes": 10
+    },
+    {
+      "source": "manual/train/pear_042.jpg",
+      "file_name": "manual-pear_042.jpg",
+      "source_sha256": "d27db19a94d59829bd8aa44d43622cc9af2175e4e6064f304983c71f53d9c89e",
+      "encoded_sha256": "d27db19a94d59829bd8aa44d43622cc9af2175e4e6064f304983c71f53d9c89e",
+      "boxes": 5
+    },
+    {
+      "source": "manual/train/pear_043.jpg",
+      "file_name": "manual-pear_043.jpg",
+      "source_sha256": "6fea47dac99cfa64917f7f36db81c09205c605ab0c778cc32ec485f10fa87277",
+      "encoded_sha256": "6fea47dac99cfa64917f7f36db81c09205c605ab0c778cc32ec485f10fa87277",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_044.jpg",
+      "file_name": "manual-pear_044.jpg",
+      "source_sha256": "476146c4af42e4056f83419da6156f9717ced2866eb79fc407ae3683cb0b0c7b",
+      "encoded_sha256": "476146c4af42e4056f83419da6156f9717ced2866eb79fc407ae3683cb0b0c7b",
+      "boxes": 2
+    },
+    {
+      "source": "manual/train/pear_045.jpg",
+      "file_name": "manual-pear_045.jpg",
+      "source_sha256": "35fe583acf03591b5fa99cf76e5287a0ed023df19b91510d03e47c2ed60db66d",
+      "encoded_sha256": "35fe583acf03591b5fa99cf76e5287a0ed023df19b91510d03e47c2ed60db66d",
+      "boxes": 19
+    },
+    {
+      "source": "manual/train/pear_047.jpg",
+      "file_name": "manual-pear_047.jpg",
+      "source_sha256": "a605814e2223b77e45d4a7719d6ec56e82da97b292c14dedf109ecee10af3466",
+      "encoded_sha256": "a605814e2223b77e45d4a7719d6ec56e82da97b292c14dedf109ecee10af3466",
+      "boxes": 1
+    },
+    {
+      "source": "manual/train/pear_050.jpg",
+      "file_name": "manual-pear_050.jpg",
+      "source_sha256": "928cf57edbe155267c070ae9da2acb33d183f74046485dbcab9c9ca5e0b2eaea",
+      "encoded_sha256": "928cf57edbe155267c070ae9da2acb33d183f74046485dbcab9c9ca5e0b2eaea",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_1.jpg",
+      "file_name": "v6-kaggle_apple_1.jpg",
+      "source_sha256": "7a278cc0d23f07d9b9678bcef1b8390c3b92a51488df751ee1b88c8ade632fce",
+      "encoded_sha256": "7a278cc0d23f07d9b9678bcef1b8390c3b92a51488df751ee1b88c8ade632fce",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_10.jpg",
+      "file_name": "v6-kaggle_apple_10.jpg",
+      "source_sha256": "8ba9b161b90d6b8d2019ef6bd93c86e47f762d3384d4a463f0135a9a4be953da",
+      "encoded_sha256": "8ba9b161b90d6b8d2019ef6bd93c86e47f762d3384d4a463f0135a9a4be953da",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_14.jpg",
+      "file_name": "v6-kaggle_apple_14.jpg",
+      "source_sha256": "d67b7e7171d24ae13e5c4f4db3dc5cb1695aeea69ea6dcfca72ca48c82772442",
+      "encoded_sha256": "d67b7e7171d24ae13e5c4f4db3dc5cb1695aeea69ea6dcfca72ca48c82772442",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_15.jpg",
+      "file_name": "v6-kaggle_apple_15.jpg",
+      "source_sha256": "6726e8ff1bf49783fdea397c9c05cdbba1c3cb6c4e59d8524f422d8da5ebc31e",
+      "encoded_sha256": "6726e8ff1bf49783fdea397c9c05cdbba1c3cb6c4e59d8524f422d8da5ebc31e",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_16.jpg",
+      "file_name": "v6-kaggle_apple_16.jpg",
+      "source_sha256": "ccb05473f7f001179e4b24eb5d1ac28a63048f62005dce63e0d6cf13022afc36",
+      "encoded_sha256": "ccb05473f7f001179e4b24eb5d1ac28a63048f62005dce63e0d6cf13022afc36",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_17.jpg",
+      "file_name": "v6-kaggle_apple_17.jpg",
+      "source_sha256": "299a58cbaddb944b6bef28e6b8a25cdd1c88742966391c91900e8557c50e3561",
+      "encoded_sha256": "299a58cbaddb944b6bef28e6b8a25cdd1c88742966391c91900e8557c50e3561",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_19.jpg",
+      "file_name": "v6-kaggle_apple_19.jpg",
+      "source_sha256": "b40966d57705beca8e9ad45344afc31ad88f07122e7f5080f6ec60edc4fb0287",
+      "encoded_sha256": "b40966d57705beca8e9ad45344afc31ad88f07122e7f5080f6ec60edc4fb0287",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_2.jpg",
+      "file_name": "v6-kaggle_apple_2.jpg",
+      "source_sha256": "a453943c7b6f8c2717650499fab657ff8da4f70ea455b69f19478449e9a619d4",
+      "encoded_sha256": "a453943c7b6f8c2717650499fab657ff8da4f70ea455b69f19478449e9a619d4",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_21.jpg",
+      "file_name": "v6-kaggle_apple_21.jpg",
+      "source_sha256": "28ada17432644bbfe86f042bda3dcd7bceffd7f4fe153234bf6a059428f64d26",
+      "encoded_sha256": "28ada17432644bbfe86f042bda3dcd7bceffd7f4fe153234bf6a059428f64d26",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/kaggle_apple_22.jpg",
+      "file_name": "v6-kaggle_apple_22.jpg",
+      "source_sha256": "8a5a86ab3515daad175dbbca804ac98be1ac48c39772e2caf02325263661bf8a",
+      "encoded_sha256": "8a5a86ab3515daad175dbbca804ac98be1ac48c39772e2caf02325263661bf8a",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_24.jpg",
+      "file_name": "v6-kaggle_apple_24.jpg",
+      "source_sha256": "87137e745649f2467c15796b6c3ca68f3b30c5fc72cd64de5e0c13b2023493fa",
+      "encoded_sha256": "87137e745649f2467c15796b6c3ca68f3b30c5fc72cd64de5e0c13b2023493fa",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_apple_28.jpg",
+      "file_name": "v6-kaggle_apple_28.jpg",
+      "source_sha256": "9153168e5d7abec19ffa5c1774e59303ee063a97fb6eb69ff10ac77ef43acc59",
+      "encoded_sha256": "9153168e5d7abec19ffa5c1774e59303ee063a97fb6eb69ff10ac77ef43acc59",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_29.jpg",
+      "file_name": "v6-kaggle_apple_29.jpg",
+      "source_sha256": "94acd1b3e98a34ddbd73a2f7bdd6a9cd2452a950c2c83cf0e23362d682391fdd",
+      "encoded_sha256": "94acd1b3e98a34ddbd73a2f7bdd6a9cd2452a950c2c83cf0e23362d682391fdd",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_33.jpg",
+      "file_name": "v6-kaggle_apple_33.jpg",
+      "source_sha256": "e445fcc6907a9bb059c120ea4fcbe8b9ec7aa54efc5bf5d4aa22694a29d396a0",
+      "encoded_sha256": "e445fcc6907a9bb059c120ea4fcbe8b9ec7aa54efc5bf5d4aa22694a29d396a0",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_35.jpg",
+      "file_name": "v6-kaggle_apple_35.jpg",
+      "source_sha256": "a182b946334af67c7aff1f6179aee53a2cd653e3ab728508878d952cd9304ee9",
+      "encoded_sha256": "a182b946334af67c7aff1f6179aee53a2cd653e3ab728508878d952cd9304ee9",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_36.jpg",
+      "file_name": "v6-kaggle_apple_36.jpg",
+      "source_sha256": "43ae51a1c71aa91443f6bd5c7f63cde59fd77993b863d62e72a32cbef010ea0b",
+      "encoded_sha256": "43ae51a1c71aa91443f6bd5c7f63cde59fd77993b863d62e72a32cbef010ea0b",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_37.jpg",
+      "file_name": "v6-kaggle_apple_37.jpg",
+      "source_sha256": "7f6842eb2398e34c7c57fa2b68e70b2552b398d69ec4ed38b5ce199a9eb48de8",
+      "encoded_sha256": "7f6842eb2398e34c7c57fa2b68e70b2552b398d69ec4ed38b5ce199a9eb48de8",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_4.jpg",
+      "file_name": "v6-kaggle_apple_4.jpg",
+      "source_sha256": "8c85eb63c5a48e1faa727a14b3567e117225a77bfd915870810632990c5009e7",
+      "encoded_sha256": "8c85eb63c5a48e1faa727a14b3567e117225a77bfd915870810632990c5009e7",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/kaggle_apple_42.jpg",
+      "file_name": "v6-kaggle_apple_42.jpg",
+      "source_sha256": "9f2718f911dd456f9f30ac0ded8091b4d6fd5ff0615db9121c6f7d39d64d41e9",
+      "encoded_sha256": "9f2718f911dd456f9f30ac0ded8091b4d6fd5ff0615db9121c6f7d39d64d41e9",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_44.jpg",
+      "file_name": "v6-kaggle_apple_44.jpg",
+      "source_sha256": "1238cd21e23913df5786370e90539b5317582d002dc9caedf2816400ec780abf",
+      "encoded_sha256": "1238cd21e23913df5786370e90539b5317582d002dc9caedf2816400ec780abf",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_45.jpg",
+      "file_name": "v6-kaggle_apple_45.jpg",
+      "source_sha256": "ea09248c121eeea8639cb81a55f244253133f27514270f004653c444b7a5d66e",
+      "encoded_sha256": "ea09248c121eeea8639cb81a55f244253133f27514270f004653c444b7a5d66e",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/kaggle_apple_46.jpg",
+      "file_name": "v6-kaggle_apple_46.jpg",
+      "source_sha256": "6138287e7759ad06c9b0f43da4223c230e681786d0af59bdde6d3c0cbd0d2466",
+      "encoded_sha256": "6138287e7759ad06c9b0f43da4223c230e681786d0af59bdde6d3c0cbd0d2466",
+      "boxes": 7
+    },
+    {
+      "source": "v6/train/kaggle_apple_48.jpg",
+      "file_name": "v6-kaggle_apple_48.jpg",
+      "source_sha256": "6ac8933f11877333e68b53e1959ec8cd2bb776a95d5619968a5d35b49079b2f5",
+      "encoded_sha256": "6ac8933f11877333e68b53e1959ec8cd2bb776a95d5619968a5d35b49079b2f5",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/kaggle_apple_50.jpg",
+      "file_name": "v6-kaggle_apple_50.jpg",
+      "source_sha256": "45c6c48074a22e0e1c6eaacaf597c1688274f3ea18f1435c087731114cf14aee",
+      "encoded_sha256": "45c6c48074a22e0e1c6eaacaf597c1688274f3ea18f1435c087731114cf14aee",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_apple_51.jpg",
+      "file_name": "v6-kaggle_apple_51.jpg",
+      "source_sha256": "6b2c1c99632bb3d7635f8513f0f3e471b1197b4de8da516e7dbd812e1ae32d1f",
+      "encoded_sha256": "6b2c1c99632bb3d7635f8513f0f3e471b1197b4de8da516e7dbd812e1ae32d1f",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_56.jpg",
+      "file_name": "v6-kaggle_apple_56.jpg",
+      "source_sha256": "52829be2e5454a5526c87f0ba2ec9fa135aa3eb508109b0105d16efddcb937b8",
+      "encoded_sha256": "52829be2e5454a5526c87f0ba2ec9fa135aa3eb508109b0105d16efddcb937b8",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_57.jpg",
+      "file_name": "v6-kaggle_apple_57.jpg",
+      "source_sha256": "afd8c7cd2fa02b7c3a3ea93765e55fdb02daf3cc91f3d2d7cba9fe63cbc38e1c",
+      "encoded_sha256": "afd8c7cd2fa02b7c3a3ea93765e55fdb02daf3cc91f3d2d7cba9fe63cbc38e1c",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_6.jpg",
+      "file_name": "v6-kaggle_apple_6.jpg",
+      "source_sha256": "222eaad2554f6e36b35f0c4d153e12917816d0e4f5869d69b861a86bf3a25cc1",
+      "encoded_sha256": "222eaad2554f6e36b35f0c4d153e12917816d0e4f5869d69b861a86bf3a25cc1",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/kaggle_apple_62.jpg",
+      "file_name": "v6-kaggle_apple_62.jpg",
+      "source_sha256": "036301f39545179394c1448b9fc1e1ff1ed749db71145eb3245efa1c33a4c6d0",
+      "encoded_sha256": "036301f39545179394c1448b9fc1e1ff1ed749db71145eb3245efa1c33a4c6d0",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_65.jpg",
+      "file_name": "v6-kaggle_apple_65.jpg",
+      "source_sha256": "9c86c4b7a3241139b8c127cc63fcc55074c55223857474bffd8aec3e36d9d4a3",
+      "encoded_sha256": "9c86c4b7a3241139b8c127cc63fcc55074c55223857474bffd8aec3e36d9d4a3",
+      "boxes": 8
+    },
+    {
+      "source": "v6/train/kaggle_apple_69.jpg",
+      "file_name": "v6-kaggle_apple_69.jpg",
+      "source_sha256": "74eba75a1a6c88b7fb4315c3975ad79435e8c405473820086f1ce5e69423ce04",
+      "encoded_sha256": "74eba75a1a6c88b7fb4315c3975ad79435e8c405473820086f1ce5e69423ce04",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_apple_7.jpg",
+      "file_name": "v6-kaggle_apple_7.jpg",
+      "source_sha256": "210fadaf30496a4a0f8d96a39f6b4a725f35d76e866545e77800de28850e8029",
+      "encoded_sha256": "210fadaf30496a4a0f8d96a39f6b4a725f35d76e866545e77800de28850e8029",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_70.jpg",
+      "file_name": "v6-kaggle_apple_70.jpg",
+      "source_sha256": "1f3926c0bd03d87244b44cc453ad567deadde790eba7cd7dffb6afd2b43e9e8f",
+      "encoded_sha256": "1f3926c0bd03d87244b44cc453ad567deadde790eba7cd7dffb6afd2b43e9e8f",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_73.jpg",
+      "file_name": "v6-kaggle_apple_73.jpg",
+      "source_sha256": "4df26049ab1a71c2d6218fcd0ab0d7ea16555555811f7ce90c0e16c0ff0f34fd",
+      "encoded_sha256": "4df26049ab1a71c2d6218fcd0ab0d7ea16555555811f7ce90c0e16c0ff0f34fd",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_74.jpg",
+      "file_name": "v6-kaggle_apple_74.jpg",
+      "source_sha256": "bbdf93e1d033fb10f4e52242e796918e65405fabb2c6ac58a0f253198410c130",
+      "encoded_sha256": "bbdf93e1d033fb10f4e52242e796918e65405fabb2c6ac58a0f253198410c130",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/kaggle_apple_8.jpg",
+      "file_name": "v6-kaggle_apple_8.jpg",
+      "source_sha256": "f536951c714e41a78eb68b41babbb18f2cd792a906f33af35dbeff79f7628f93",
+      "encoded_sha256": "f536951c714e41a78eb68b41babbb18f2cd792a906f33af35dbeff79f7628f93",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_apple_9.jpg",
+      "file_name": "v6-kaggle_apple_9.jpg",
+      "source_sha256": "e4ceff50acf5b07bccad2de60237f402411a4f5bc07754928c9228021a16d987",
+      "encoded_sha256": "e4ceff50acf5b07bccad2de60237f402411a4f5bc07754928c9228021a16d987",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_14.jpg",
+      "file_name": "v6-kaggle_banana_14.jpg",
+      "source_sha256": "a8753a33cb7a0f73c32d51aabbf7533105c7d8bcaba4791fd081c7dde62c1f8d",
+      "encoded_sha256": "a8753a33cb7a0f73c32d51aabbf7533105c7d8bcaba4791fd081c7dde62c1f8d",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/kaggle_banana_17.jpg",
+      "file_name": "v6-kaggle_banana_17.jpg",
+      "source_sha256": "3b813750e9219c72090c7b9c0c72d19fd4a70f0bdc0e75790f955a128f4043c2",
+      "encoded_sha256": "3b813750e9219c72090c7b9c0c72d19fd4a70f0bdc0e75790f955a128f4043c2",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/kaggle_banana_21.jpg",
+      "file_name": "v6-kaggle_banana_21.jpg",
+      "source_sha256": "51ce82688a306390d3d47bb6f7cb4fb281126a5d3762ef3400124a018bd09ca2",
+      "encoded_sha256": "51ce82688a306390d3d47bb6f7cb4fb281126a5d3762ef3400124a018bd09ca2",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_banana_23.jpg",
+      "file_name": "v6-kaggle_banana_23.jpg",
+      "source_sha256": "cc14868829e1683fa31a7fca590c0058a4452952cb5c2a49605d04964d72a152",
+      "encoded_sha256": "cc14868829e1683fa31a7fca590c0058a4452952cb5c2a49605d04964d72a152",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_24.jpg",
+      "file_name": "v6-kaggle_banana_24.jpg",
+      "source_sha256": "2a29ce0a1fba8d48175bbd770a89c32a26086114e9672e4d801fa9b69e131519",
+      "encoded_sha256": "2a29ce0a1fba8d48175bbd770a89c32a26086114e9672e4d801fa9b69e131519",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_29.jpg",
+      "file_name": "v6-kaggle_banana_29.jpg",
+      "source_sha256": "2865ff8bfcbd2179490e22c7ba499ebc7f3b6bb0590dba1aaae20a7161cb16e4",
+      "encoded_sha256": "2865ff8bfcbd2179490e22c7ba499ebc7f3b6bb0590dba1aaae20a7161cb16e4",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_30.jpg",
+      "file_name": "v6-kaggle_banana_30.jpg",
+      "source_sha256": "a33edc84d83ac6f663243d86b4f417b959d375cd022d2344996835faa7ea4b30",
+      "encoded_sha256": "a33edc84d83ac6f663243d86b4f417b959d375cd022d2344996835faa7ea4b30",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_banana_34.jpg",
+      "file_name": "v6-kaggle_banana_34.jpg",
+      "source_sha256": "a73d171cd4b9877a8e37d292e15d393976519c5c2baf0c1b8b8c5800cd5d796a",
+      "encoded_sha256": "a73d171cd4b9877a8e37d292e15d393976519c5c2baf0c1b8b8c5800cd5d796a",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_36.jpg",
+      "file_name": "v6-kaggle_banana_36.jpg",
+      "source_sha256": "19df52362246065d4cfa3bab77e8e6096891963636b10222e495343eeb2d0558",
+      "encoded_sha256": "19df52362246065d4cfa3bab77e8e6096891963636b10222e495343eeb2d0558",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_37.jpg",
+      "file_name": "v6-kaggle_banana_37.jpg",
+      "source_sha256": "6724c2a8fa74145389cae09b9de7bcc6cc6e872f7ab8df00ef87f193334e82a9",
+      "encoded_sha256": "6724c2a8fa74145389cae09b9de7bcc6cc6e872f7ab8df00ef87f193334e82a9",
+      "boxes": 7
+    },
+    {
+      "source": "v6/train/kaggle_banana_38.jpg",
+      "file_name": "v6-kaggle_banana_38.jpg",
+      "source_sha256": "5e2881a1d0f54d192441cf9f4dfea98888f60b64a585d899130e7b3b0e62ee75",
+      "encoded_sha256": "5e2881a1d0f54d192441cf9f4dfea98888f60b64a585d899130e7b3b0e62ee75",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_39.jpg",
+      "file_name": "v6-kaggle_banana_39.jpg",
+      "source_sha256": "6ff4f93ff09d84d82236cc3f87f2150ff719a5f2c4f1315b381a05b93a966ca0",
+      "encoded_sha256": "6ff4f93ff09d84d82236cc3f87f2150ff719a5f2c4f1315b381a05b93a966ca0",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_4.jpg",
+      "file_name": "v6-kaggle_banana_4.jpg",
+      "source_sha256": "6a7d9c75a92abe043238a43af6c0bddd2592a97d2bf779f55dbdae68da77e9db",
+      "encoded_sha256": "6a7d9c75a92abe043238a43af6c0bddd2592a97d2bf779f55dbdae68da77e9db",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/kaggle_banana_44.jpg",
+      "file_name": "v6-kaggle_banana_44.jpg",
+      "source_sha256": "79e91eb334783b31acb2f480374054202a24ef5b15bd192f5f089d9fefa6bc89",
+      "encoded_sha256": "79e91eb334783b31acb2f480374054202a24ef5b15bd192f5f089d9fefa6bc89",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_45.jpg",
+      "file_name": "v6-kaggle_banana_45.jpg",
+      "source_sha256": "fce9906e2418161692bc281d019769979ba65800fe70f47a7fd6a481d64ac6bf",
+      "encoded_sha256": "fce9906e2418161692bc281d019769979ba65800fe70f47a7fd6a481d64ac6bf",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_49.jpg",
+      "file_name": "v6-kaggle_banana_49.jpg",
+      "source_sha256": "cc7c59c8936411c18b1a993e778ea98512c6a928b231d1a8b7fe89a1be89ccf0",
+      "encoded_sha256": "cc7c59c8936411c18b1a993e778ea98512c6a928b231d1a8b7fe89a1be89ccf0",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_5.jpg",
+      "file_name": "v6-kaggle_banana_5.jpg",
+      "source_sha256": "da6d8423120f154693781c967fca4d9633cf948bfac39a163fbc7730a1ca6365",
+      "encoded_sha256": "da6d8423120f154693781c967fca4d9633cf948bfac39a163fbc7730a1ca6365",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/kaggle_banana_51.jpg",
+      "file_name": "v6-kaggle_banana_51.jpg",
+      "source_sha256": "81a1dfe43d3feaadde2f1ba961d4ae4655320a2915cc4f0b17a548face8d9a6a",
+      "encoded_sha256": "81a1dfe43d3feaadde2f1ba961d4ae4655320a2915cc4f0b17a548face8d9a6a",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_banana_54.jpg",
+      "file_name": "v6-kaggle_banana_54.jpg",
+      "source_sha256": "aec7110940c89e23b7746b50567a8b7a7d68dc2fd58764010c2e62783fe9df02",
+      "encoded_sha256": "aec7110940c89e23b7746b50567a8b7a7d68dc2fd58764010c2e62783fe9df02",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_banana_59.jpg",
+      "file_name": "v6-kaggle_banana_59.jpg",
+      "source_sha256": "ff705d607edaec8e746b7999b47f6a9fa188fc183c8c637793b4db70e737da66",
+      "encoded_sha256": "ff705d607edaec8e746b7999b47f6a9fa188fc183c8c637793b4db70e737da66",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_60.jpg",
+      "file_name": "v6-kaggle_banana_60.jpg",
+      "source_sha256": "107a7590000bcf96190566fce43cd4a7e82211210c5e1b48a2b5196ae0b03193",
+      "encoded_sha256": "107a7590000bcf96190566fce43cd4a7e82211210c5e1b48a2b5196ae0b03193",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/kaggle_banana_62.jpg",
+      "file_name": "v6-kaggle_banana_62.jpg",
+      "source_sha256": "c284c38a358709b47e0892fe26275fdcbf9e1058836beaf3457b80e9042efdbd",
+      "encoded_sha256": "c284c38a358709b47e0892fe26275fdcbf9e1058836beaf3457b80e9042efdbd",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_64.jpg",
+      "file_name": "v6-kaggle_banana_64.jpg",
+      "source_sha256": "e713c3fb60dd8946ddf47163e1cc1b8e7e72e64a83399456d3e74d0ce893a4da",
+      "encoded_sha256": "e713c3fb60dd8946ddf47163e1cc1b8e7e72e64a83399456d3e74d0ce893a4da",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_66.jpg",
+      "file_name": "v6-kaggle_banana_66.jpg",
+      "source_sha256": "16553678757067ac13fd844616e68018aee736d8af5489137a9f12592a3be8de",
+      "encoded_sha256": "16553678757067ac13fd844616e68018aee736d8af5489137a9f12592a3be8de",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_banana_69.jpg",
+      "file_name": "v6-kaggle_banana_69.jpg",
+      "source_sha256": "e3d46e959aab0da01dec833f9a581cac1ee8c663869527afece9ce0e0c195c8c",
+      "encoded_sha256": "e3d46e959aab0da01dec833f9a581cac1ee8c663869527afece9ce0e0c195c8c",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_70.jpg",
+      "file_name": "v6-kaggle_banana_70.jpg",
+      "source_sha256": "e4375722569af58e862bb8aacaa58c02be5bf95804cd2aa3d48fb62f34a772dd",
+      "encoded_sha256": "e4375722569af58e862bb8aacaa58c02be5bf95804cd2aa3d48fb62f34a772dd",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_71.jpg",
+      "file_name": "v6-kaggle_banana_71.jpg",
+      "source_sha256": "14342909da73219e21c12de018dedfaa4bd594c72d5301bced69094648ca1737",
+      "encoded_sha256": "14342909da73219e21c12de018dedfaa4bd594c72d5301bced69094648ca1737",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_73.jpg",
+      "file_name": "v6-kaggle_banana_73.jpg",
+      "source_sha256": "cecd84796d5e96b9edfffb7fc57882fced06abdcb732a6c211f946d6f2a8b1b3",
+      "encoded_sha256": "cecd84796d5e96b9edfffb7fc57882fced06abdcb732a6c211f946d6f2a8b1b3",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_banana_76.jpg",
+      "file_name": "v6-kaggle_banana_76.jpg",
+      "source_sha256": "8719bd237eebe63c7d0b37929c0d53622b8d3c3b389c861832509e993ef046db",
+      "encoded_sha256": "8719bd237eebe63c7d0b37929c0d53622b8d3c3b389c861832509e993ef046db",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_mixed_1.jpg",
+      "file_name": "v6-kaggle_mixed_1.jpg",
+      "source_sha256": "816b2a37a6a900f95396b0e7f0f5128ada1d9c877a991c704693f6630d16d4ab",
+      "encoded_sha256": "816b2a37a6a900f95396b0e7f0f5128ada1d9c877a991c704693f6630d16d4ab",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_mixed_12.jpg",
+      "file_name": "v6-kaggle_mixed_12.jpg",
+      "source_sha256": "d682065cff94a4f561508b41ed6cf5619cb9ed2e27a3f210c9c0d846547fb4cb",
+      "encoded_sha256": "d682065cff94a4f561508b41ed6cf5619cb9ed2e27a3f210c9c0d846547fb4cb",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_mixed_15.jpg",
+      "file_name": "v6-kaggle_mixed_15.jpg",
+      "source_sha256": "b381c6fc34284cde12b4fbf4a530dde50777df956074555d766353b7df828509",
+      "encoded_sha256": "b381c6fc34284cde12b4fbf4a530dde50777df956074555d766353b7df828509",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_mixed_4.jpg",
+      "file_name": "v6-kaggle_mixed_4.jpg",
+      "source_sha256": "204dd4b7ed73a812df07e4c889ec9622e3992b2298c432f43303dc27b2ada09d",
+      "encoded_sha256": "204dd4b7ed73a812df07e4c889ec9622e3992b2298c432f43303dc27b2ada09d",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_mixed_6.jpg",
+      "file_name": "v6-kaggle_mixed_6.jpg",
+      "source_sha256": "aa9f5433a49c0ef857b44aa4a8670aca806abad0761e2262ae7a19550e14024c",
+      "encoded_sha256": "aa9f5433a49c0ef857b44aa4a8670aca806abad0761e2262ae7a19550e14024c",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_orange_12.jpg",
+      "file_name": "v6-kaggle_orange_12.jpg",
+      "source_sha256": "8dbc054b94fea95582dd70fab26ed3a2643ef37ef55e4052e587b82e2b24058d",
+      "encoded_sha256": "8dbc054b94fea95582dd70fab26ed3a2643ef37ef55e4052e587b82e2b24058d",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_13.jpg",
+      "file_name": "v6-kaggle_orange_13.jpg",
+      "source_sha256": "a7f73efe7275287a071ddc10879cc7b534f1143a4862a15e2e8ac955e6bac079",
+      "encoded_sha256": "a7f73efe7275287a071ddc10879cc7b534f1143a4862a15e2e8ac955e6bac079",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_21.jpg",
+      "file_name": "v6-kaggle_orange_21.jpg",
+      "source_sha256": "119ba9e67d4a964299cc180916aa28cb6dfbc9b556419af66e787a0eb415943b",
+      "encoded_sha256": "119ba9e67d4a964299cc180916aa28cb6dfbc9b556419af66e787a0eb415943b",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/kaggle_orange_25.jpg",
+      "file_name": "v6-kaggle_orange_25.jpg",
+      "source_sha256": "709a3c027cb204c7738f85427cf04f1da6d0fb233657e57212f5520ebf1affd1",
+      "encoded_sha256": "709a3c027cb204c7738f85427cf04f1da6d0fb233657e57212f5520ebf1affd1",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_32.jpg",
+      "file_name": "v6-kaggle_orange_32.jpg",
+      "source_sha256": "335fdd5e8820590736c4c64aeba6fb27f604648cc993e2e2fde131902697cb81",
+      "encoded_sha256": "335fdd5e8820590736c4c64aeba6fb27f604648cc993e2e2fde131902697cb81",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/kaggle_orange_37.jpg",
+      "file_name": "v6-kaggle_orange_37.jpg",
+      "source_sha256": "32a151addcf65136200c2c452f42b281591225c3bc1583c6118205a90767fb19",
+      "encoded_sha256": "32a151addcf65136200c2c452f42b281591225c3bc1583c6118205a90767fb19",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_4.jpg",
+      "file_name": "v6-kaggle_orange_4.jpg",
+      "source_sha256": "1eeedc4205d54e3296daac450c724facdb46c0530ae782d22ed569453c43eb07",
+      "encoded_sha256": "1eeedc4205d54e3296daac450c724facdb46c0530ae782d22ed569453c43eb07",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_44.jpg",
+      "file_name": "v6-kaggle_orange_44.jpg",
+      "source_sha256": "e3213fecd9f5adf1c6dfc1165a881250d3fbc0d2d2e2010353f5a0744f17868b",
+      "encoded_sha256": "e3213fecd9f5adf1c6dfc1165a881250d3fbc0d2d2e2010353f5a0744f17868b",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_46.jpg",
+      "file_name": "v6-kaggle_orange_46.jpg",
+      "source_sha256": "44746a2874a35ad184f33b0f8f1ded21ff87ae34cdf06ad2b2f9689d1ee59f6b",
+      "encoded_sha256": "44746a2874a35ad184f33b0f8f1ded21ff87ae34cdf06ad2b2f9689d1ee59f6b",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_53.jpg",
+      "file_name": "v6-kaggle_orange_53.jpg",
+      "source_sha256": "fb579b6b0b7d575edf7488a4b37032b17a8468cc8456b09e00b43717e29c13bc",
+      "encoded_sha256": "fb579b6b0b7d575edf7488a4b37032b17a8468cc8456b09e00b43717e29c13bc",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_55.jpg",
+      "file_name": "v6-kaggle_orange_55.jpg",
+      "source_sha256": "708a503390b39df873fa6f66979bcf5ea4f3db8404dc85a1712ddbf31c78c066",
+      "encoded_sha256": "708a503390b39df873fa6f66979bcf5ea4f3db8404dc85a1712ddbf31c78c066",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_57.jpg",
+      "file_name": "v6-kaggle_orange_57.jpg",
+      "source_sha256": "0ec58ddc5981ba96ebdc5e90255e9e942d57658d8058e5f5d491026e92578233",
+      "encoded_sha256": "0ec58ddc5981ba96ebdc5e90255e9e942d57658d8058e5f5d491026e92578233",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/kaggle_orange_67.jpg",
+      "file_name": "v6-kaggle_orange_67.jpg",
+      "source_sha256": "575346ce4dc5b5a21fcf6fe027736afe77b2fed4c65413a416a2e5396b1ee003",
+      "encoded_sha256": "575346ce4dc5b5a21fcf6fe027736afe77b2fed4c65413a416a2e5396b1ee003",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_68.jpg",
+      "file_name": "v6-kaggle_orange_68.jpg",
+      "source_sha256": "2de580bc6f7cea04fc6374f17fd7cc201d67c009fbc2482ad5797b7138b2d5e4",
+      "encoded_sha256": "2de580bc6f7cea04fc6374f17fd7cc201d67c009fbc2482ad5797b7138b2d5e4",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_72.jpg",
+      "file_name": "v6-kaggle_orange_72.jpg",
+      "source_sha256": "1d426253b706dd5fb0cae4bbf54dabd2527ade028d9054c51c8074c88230304c",
+      "encoded_sha256": "1d426253b706dd5fb0cae4bbf54dabd2527ade028d9054c51c8074c88230304c",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_73.jpg",
+      "file_name": "v6-kaggle_orange_73.jpg",
+      "source_sha256": "92008a087af521e587463e4810bd8e7e41c5570ea1c7d500ea130cc6fbb783f7",
+      "encoded_sha256": "92008a087af521e587463e4810bd8e7e41c5570ea1c7d500ea130cc6fbb783f7",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/kaggle_orange_75.jpg",
+      "file_name": "v6-kaggle_orange_75.jpg",
+      "source_sha256": "6bc126db3de34731cf4c044fe4ca062a7191a11fb2956112bda7a178838f7d05",
+      "encoded_sha256": "6bc126db3de34731cf4c044fe4ca062a7191a11fb2956112bda7a178838f7d05",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_078821d86db99fc9.jpg",
+      "file_name": "v6-oi_078821d86db99fc9.jpg",
+      "source_sha256": "6c83db71cd99f14713b71e7f9ba1877447e52dea559266c7f300430dc30b58ec",
+      "encoded_sha256": "6c83db71cd99f14713b71e7f9ba1877447e52dea559266c7f300430dc30b58ec",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/oi_105433f9d808d18e.jpg",
+      "file_name": "v6-oi_105433f9d808d18e.jpg",
+      "source_sha256": "6bd624bcc24634d60fd4a48158ba23f9da704d226959f5c6f9596569b2197b12",
+      "encoded_sha256": "6bd624bcc24634d60fd4a48158ba23f9da704d226959f5c6f9596569b2197b12",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_1e6efc60e52f7919.jpg",
+      "file_name": "v6-oi_1e6efc60e52f7919.jpg",
+      "source_sha256": "fb0307d16df51a7ff064eb658740af9df78113346d98dd8f25b3e19dea931392",
+      "encoded_sha256": "fb0307d16df51a7ff064eb658740af9df78113346d98dd8f25b3e19dea931392",
+      "boxes": 9
+    },
+    {
+      "source": "v6/train/oi_2699aeff9eb68538.jpg",
+      "file_name": "v6-oi_2699aeff9eb68538.jpg",
+      "source_sha256": "41c95c8f86bbbfaa2b22bba3bd794b33fc8bd86655630edcfc953b799a85cb35",
+      "encoded_sha256": "41c95c8f86bbbfaa2b22bba3bd794b33fc8bd86655630edcfc953b799a85cb35",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/oi_275f429194a6683a.jpg",
+      "file_name": "v6-oi_275f429194a6683a.jpg",
+      "source_sha256": "99649ed4bc8df661b21dde3c51faa1515896c8231a8a279f3a6affb597813231",
+      "encoded_sha256": "99649ed4bc8df661b21dde3c51faa1515896c8231a8a279f3a6affb597813231",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/oi_2d3bf81d68393650.jpg",
+      "file_name": "v6-oi_2d3bf81d68393650.jpg",
+      "source_sha256": "898296798b13d2c5d56602af38f13316774404c0141bd80a65d99cb9b923a3fe",
+      "encoded_sha256": "898296798b13d2c5d56602af38f13316774404c0141bd80a65d99cb9b923a3fe",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_2fe4f21e409f0a56.jpg",
+      "file_name": "v6-oi_2fe4f21e409f0a56.jpg",
+      "source_sha256": "59647a96815812427e14b422736ebee54e0dfa991778567809cd6c1d6a149d83",
+      "encoded_sha256": "59647a96815812427e14b422736ebee54e0dfa991778567809cd6c1d6a149d83",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_3e810338e95a9cee.jpg",
+      "file_name": "v6-oi_3e810338e95a9cee.jpg",
+      "source_sha256": "a14a4f0391f61806a05802a0e6205ff6b84704ec5eee740a339a9d5b0b63bf30",
+      "encoded_sha256": "a14a4f0391f61806a05802a0e6205ff6b84704ec5eee740a339a9d5b0b63bf30",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_41e2356b97f775c4.jpg",
+      "file_name": "v6-oi_41e2356b97f775c4.jpg",
+      "source_sha256": "800ddd09bb7f1888d501bf59558a64797d8262e528ed87c70a763eee3ca28221",
+      "encoded_sha256": "800ddd09bb7f1888d501bf59558a64797d8262e528ed87c70a763eee3ca28221",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/oi_500ef7bbed25b42d.jpg",
+      "file_name": "v6-oi_500ef7bbed25b42d.jpg",
+      "source_sha256": "5eba020984315c9994d2d33168f463576d8a81d8741159aec321a77b682f2572",
+      "encoded_sha256": "5eba020984315c9994d2d33168f463576d8a81d8741159aec321a77b682f2572",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/oi_621d666570933209.jpg",
+      "file_name": "v6-oi_621d666570933209.jpg",
+      "source_sha256": "ea21ebadccadf72b51bae1296b5c5bf0851dc6f4889546b4470fa799d57395c8",
+      "encoded_sha256": "ea21ebadccadf72b51bae1296b5c5bf0851dc6f4889546b4470fa799d57395c8",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_672649d03eb7248b.jpg",
+      "file_name": "v6-oi_672649d03eb7248b.jpg",
+      "source_sha256": "3dd144da2bba028ab7b88ce2dd436ed356dbdc38dd9f0be89489360bc87251ad",
+      "encoded_sha256": "3dd144da2bba028ab7b88ce2dd436ed356dbdc38dd9f0be89489360bc87251ad",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_69974d01b659acfe.jpg",
+      "file_name": "v6-oi_69974d01b659acfe.jpg",
+      "source_sha256": "38f5f556736328c54fef123ba48536d78f74dd5044961060a9727e763dd15d2a",
+      "encoded_sha256": "38f5f556736328c54fef123ba48536d78f74dd5044961060a9727e763dd15d2a",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/oi_69f3f3889793e68e.jpg",
+      "file_name": "v6-oi_69f3f3889793e68e.jpg",
+      "source_sha256": "e4a6e616bce47f942abf25d1aeec5e89eb5b581f1cc11bf6259cb953ca5850c5",
+      "encoded_sha256": "e4a6e616bce47f942abf25d1aeec5e89eb5b581f1cc11bf6259cb953ca5850c5",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_6e9f89a2758892d3.jpg",
+      "file_name": "v6-oi_6e9f89a2758892d3.jpg",
+      "source_sha256": "12ae4b78b0cc1adfa0f0848fe69679edd98c56854055e35f6085c143a954921c",
+      "encoded_sha256": "12ae4b78b0cc1adfa0f0848fe69679edd98c56854055e35f6085c143a954921c",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_6f5f56c01df801c7.jpg",
+      "file_name": "v6-oi_6f5f56c01df801c7.jpg",
+      "source_sha256": "c533b52832f389eb098278dad8175090426a3f1d8ec33dbb564b42533417a365",
+      "encoded_sha256": "c533b52832f389eb098278dad8175090426a3f1d8ec33dbb564b42533417a365",
+      "boxes": 14
+    },
+    {
+      "source": "v6/train/oi_79f629405dd16464.jpg",
+      "file_name": "v6-oi_79f629405dd16464.jpg",
+      "source_sha256": "a51dfef97a26d58a87251b991c0a010a616e8763baf9ee6c648791af6ce6a8a9",
+      "encoded_sha256": "a51dfef97a26d58a87251b991c0a010a616e8763baf9ee6c648791af6ce6a8a9",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/oi_8ce6d8afb2779d20.jpg",
+      "file_name": "v6-oi_8ce6d8afb2779d20.jpg",
+      "source_sha256": "7826662a1d64572c92cd06c98fd813bb98a8eae29e9087b28d5073c409a1e635",
+      "encoded_sha256": "7826662a1d64572c92cd06c98fd813bb98a8eae29e9087b28d5073c409a1e635",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_a34275c238d98efa.jpg",
+      "file_name": "v6-oi_a34275c238d98efa.jpg",
+      "source_sha256": "c0a2ce38c243a553ef35af0d11a3d16890436880320b1d659b8befb21786f9fc",
+      "encoded_sha256": "c0a2ce38c243a553ef35af0d11a3d16890436880320b1d659b8befb21786f9fc",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_a9eaae4555ad0a96.jpg",
+      "file_name": "v6-oi_a9eaae4555ad0a96.jpg",
+      "source_sha256": "b3c98d7702b80329f34d646f8fea077429ef560256cf3303b038ee519fff85ff",
+      "encoded_sha256": "b3c98d7702b80329f34d646f8fea077429ef560256cf3303b038ee519fff85ff",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/oi_aa41598448363fd5.jpg",
+      "file_name": "v6-oi_aa41598448363fd5.jpg",
+      "source_sha256": "3489e99a83f0001c37fb943da4a10df6da81297c47e1e6061ea706a453dfc6ac",
+      "encoded_sha256": "3489e99a83f0001c37fb943da4a10df6da81297c47e1e6061ea706a453dfc6ac",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/oi_b6fb83d9e81594cd.jpg",
+      "file_name": "v6-oi_b6fb83d9e81594cd.jpg",
+      "source_sha256": "bfaab9896e8cc2d7af7a86545ad034898b54c1c1f722e6f9b7d1cb58d90d1fdc",
+      "encoded_sha256": "bfaab9896e8cc2d7af7a86545ad034898b54c1c1f722e6f9b7d1cb58d90d1fdc",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_becc028793504bdc.jpg",
+      "file_name": "v6-oi_becc028793504bdc.jpg",
+      "source_sha256": "51a9ba2a94adc64f43bf5f519d7e177f75835f7fc94d6fda7556cc9cd0cf5b21",
+      "encoded_sha256": "51a9ba2a94adc64f43bf5f519d7e177f75835f7fc94d6fda7556cc9cd0cf5b21",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_c2c19be58ed7280b.jpg",
+      "file_name": "v6-oi_c2c19be58ed7280b.jpg",
+      "source_sha256": "d8d8da34255cc51744b9d08f7aabb7b14f6874f519bf613f9f3ee5598e7a8550",
+      "encoded_sha256": "d8d8da34255cc51744b9d08f7aabb7b14f6874f519bf613f9f3ee5598e7a8550",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/oi_c552e01cc9f3f0be.jpg",
+      "file_name": "v6-oi_c552e01cc9f3f0be.jpg",
+      "source_sha256": "db3b516f4628a31d647f37affb6e57fe15e16cd686f3e83ccad69713e64c5ab8",
+      "encoded_sha256": "db3b516f4628a31d647f37affb6e57fe15e16cd686f3e83ccad69713e64c5ab8",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_c78165afc346ece0.jpg",
+      "file_name": "v6-oi_c78165afc346ece0.jpg",
+      "source_sha256": "1a65405bfb5347911a1bfd10478822096ca2971445418234e84af5f8fc66b889",
+      "encoded_sha256": "1a65405bfb5347911a1bfd10478822096ca2971445418234e84af5f8fc66b889",
+      "boxes": 10
+    },
+    {
+      "source": "v6/train/oi_d0ac2231cb048520.jpg",
+      "file_name": "v6-oi_d0ac2231cb048520.jpg",
+      "source_sha256": "9c1a7ceab82bc28f2c7d5b69618b22c7bc5b5c1028dc1417bba38dbe1c579ef8",
+      "encoded_sha256": "9c1a7ceab82bc28f2c7d5b69618b22c7bc5b5c1028dc1417bba38dbe1c579ef8",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_d853167e41ec6b42.jpg",
+      "file_name": "v6-oi_d853167e41ec6b42.jpg",
+      "source_sha256": "c40d948c84e90cfe1b55fca4d4e534ea51cb329a2bfe95078fd338cb76aa8daf",
+      "encoded_sha256": "c40d948c84e90cfe1b55fca4d4e534ea51cb329a2bfe95078fd338cb76aa8daf",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/oi_df7e68b25fe60ac2.jpg",
+      "file_name": "v6-oi_df7e68b25fe60ac2.jpg",
+      "source_sha256": "4a8e7087103792752f0736040d297aec37b29bf6cc570d28ca2a550c500ed7d5",
+      "encoded_sha256": "4a8e7087103792752f0736040d297aec37b29bf6cc570d28ca2a550c500ed7d5",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_f0f7bbb186ba2c15.jpg",
+      "file_name": "v6-oi_f0f7bbb186ba2c15.jpg",
+      "source_sha256": "d956610717d2e11b21a1a099e959a5d4684ea442c8d5d4b8cc7115a6e9ced7c6",
+      "encoded_sha256": "d956610717d2e11b21a1a099e959a5d4684ea442c8d5d4b8cc7115a6e9ced7c6",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/oi_f6d564bd1a412584.jpg",
+      "file_name": "v6-oi_f6d564bd1a412584.jpg",
+      "source_sha256": "2f717ecd13187a9de896f2f6e2df5c925fda3acb19cf95c7a00c0b060e020f47",
+      "encoded_sha256": "2f717ecd13187a9de896f2f6e2df5c925fda3acb19cf95c7a00c0b060e020f47",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/oi_ff3e3f98de225575.jpg",
+      "file_name": "v6-oi_ff3e3f98de225575.jpg",
+      "source_sha256": "5beafc8dc7d848733a3d8719399b6b648483828c8310f782363a03e0ce057459",
+      "encoded_sha256": "5beafc8dc7d848733a3d8719399b6b648483828c8310f782363a03e0ce057459",
+      "boxes": 1
+    },
+    {
+      "source": "v6/train/oi_04867d400b93aff6.jpg",
+      "file_name": "v6-oi_04867d400b93aff6.jpg",
+      "source_sha256": "044b4f15c7d47cf8d3adeae58c5d6f0c4d7f1c12470e57cd931d0ba5cf1ea08b",
+      "encoded_sha256": "044b4f15c7d47cf8d3adeae58c5d6f0c4d7f1c12470e57cd931d0ba5cf1ea08b",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_07147ae6229840c3.jpg",
+      "file_name": "v6-oi_07147ae6229840c3.jpg",
+      "source_sha256": "78090af3057bb914ae2295b16ce8a673915e235283429df087b8673f35e460ce",
+      "encoded_sha256": "78090af3057bb914ae2295b16ce8a673915e235283429df087b8673f35e460ce",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_243a91ffe8b682dd.jpg",
+      "file_name": "v6-oi_243a91ffe8b682dd.jpg",
+      "source_sha256": "182d2047c808ee5bb6cc0c6a90606c9ffd7df31c2c27c7ae43b97b75ef841095",
+      "encoded_sha256": "182d2047c808ee5bb6cc0c6a90606c9ffd7df31c2c27c7ae43b97b75ef841095",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_25abf35bf511fe1c.jpg",
+      "file_name": "v6-oi_25abf35bf511fe1c.jpg",
+      "source_sha256": "a2520a8541ac370b42f6185cb533a72d93358ddde40559b2ed9aa50214febf28",
+      "encoded_sha256": "a2520a8541ac370b42f6185cb533a72d93358ddde40559b2ed9aa50214febf28",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_2d5b610abc666cda.jpg",
+      "file_name": "v6-oi_2d5b610abc666cda.jpg",
+      "source_sha256": "a91c602a6ace3e5fbcf2903063894ec06027782e4b8db6cc4a5d2c53b5d517df",
+      "encoded_sha256": "a91c602a6ace3e5fbcf2903063894ec06027782e4b8db6cc4a5d2c53b5d517df",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_36c3fee998686f2f.jpg",
+      "file_name": "v6-oi_36c3fee998686f2f.jpg",
+      "source_sha256": "2dc7c09c4e7ad53fa509bcfa5c58a25742ae71a34d780667f1f995842f17e98b",
+      "encoded_sha256": "2dc7c09c4e7ad53fa509bcfa5c58a25742ae71a34d780667f1f995842f17e98b",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_377c6e972c443b60.jpg",
+      "file_name": "v6-oi_377c6e972c443b60.jpg",
+      "source_sha256": "60d09983719c8a94194a53d414ee1feb352ce6dcd2aefd7fd7596b06d10fe2b3",
+      "encoded_sha256": "60d09983719c8a94194a53d414ee1feb352ce6dcd2aefd7fd7596b06d10fe2b3",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_3e0c83a2112e9f90.jpg",
+      "file_name": "v6-oi_3e0c83a2112e9f90.jpg",
+      "source_sha256": "15e92e07ec0257790987f8576c1a9e9b988546c9ea2cf711fd75cf978f591cb8",
+      "encoded_sha256": "15e92e07ec0257790987f8576c1a9e9b988546c9ea2cf711fd75cf978f591cb8",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_46159a1609ac1fb6.jpg",
+      "file_name": "v6-oi_46159a1609ac1fb6.jpg",
+      "source_sha256": "185c6436a864ccedb86fb81ca3633eb76c546c5e772717a8646809316e405bfe",
+      "encoded_sha256": "185c6436a864ccedb86fb81ca3633eb76c546c5e772717a8646809316e405bfe",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_46e352a9a6bffc57.jpg",
+      "file_name": "v6-oi_46e352a9a6bffc57.jpg",
+      "source_sha256": "61aea11784989107eae8931cae0883d3169e4a3fc4bfe9af6a89b28948282517",
+      "encoded_sha256": "61aea11784989107eae8931cae0883d3169e4a3fc4bfe9af6a89b28948282517",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_4b1e163decd0cf24.jpg",
+      "file_name": "v6-oi_4b1e163decd0cf24.jpg",
+      "source_sha256": "8da7a2e438c590de5e21bc25365cda9aa0869b6d25d149aebe19d71a71a1ca90",
+      "encoded_sha256": "8da7a2e438c590de5e21bc25365cda9aa0869b6d25d149aebe19d71a71a1ca90",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_5d77807dcab2d7a8.jpg",
+      "file_name": "v6-oi_5d77807dcab2d7a8.jpg",
+      "source_sha256": "03c979ef0aac0bd42997c39b3f1943b8b2112814a51d4b068ee4abfab4d5b201",
+      "encoded_sha256": "03c979ef0aac0bd42997c39b3f1943b8b2112814a51d4b068ee4abfab4d5b201",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_5dba0202d89118ef.jpg",
+      "file_name": "v6-oi_5dba0202d89118ef.jpg",
+      "source_sha256": "d5e5bbc254f717de3e1957f879edc4c0ada1642ac68ddbb137016147457ae2df",
+      "encoded_sha256": "d5e5bbc254f717de3e1957f879edc4c0ada1642ac68ddbb137016147457ae2df",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_62bcb7870dfccd1e.jpg",
+      "file_name": "v6-oi_62bcb7870dfccd1e.jpg",
+      "source_sha256": "f4f9913c1e695b02fcffeec907bce1ca07c6fcd3dbc54ff2d952483b5984ca1f",
+      "encoded_sha256": "f4f9913c1e695b02fcffeec907bce1ca07c6fcd3dbc54ff2d952483b5984ca1f",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_62eb733bbd21228f.jpg",
+      "file_name": "v6-oi_62eb733bbd21228f.jpg",
+      "source_sha256": "bbecae7e2ab6864fc196796b429ba884ed044451946eb51959e4ee2056b27041",
+      "encoded_sha256": "bbecae7e2ab6864fc196796b429ba884ed044451946eb51959e4ee2056b27041",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_758d529a0b5f5f38.jpg",
+      "file_name": "v6-oi_758d529a0b5f5f38.jpg",
+      "source_sha256": "90ffcbbaef69ba7c6b37995831daf7911690a6647d6d1f3bb8e9c1bfea493305",
+      "encoded_sha256": "90ffcbbaef69ba7c6b37995831daf7911690a6647d6d1f3bb8e9c1bfea493305",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_812bbb7aa8ade01a.jpg",
+      "file_name": "v6-oi_812bbb7aa8ade01a.jpg",
+      "source_sha256": "49e735aa140d7e38524f180e607796d66d926c5c01591155c5c8113756e188ea",
+      "encoded_sha256": "49e735aa140d7e38524f180e607796d66d926c5c01591155c5c8113756e188ea",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_8621f31b14304859.jpg",
+      "file_name": "v6-oi_8621f31b14304859.jpg",
+      "source_sha256": "e3a77c4ffa39508f7e2b3ccc14f7b7f243e83a39f52c81182a05a9771781f8a8",
+      "encoded_sha256": "e3a77c4ffa39508f7e2b3ccc14f7b7f243e83a39f52c81182a05a9771781f8a8",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_97ecdbff88a9baa9.jpg",
+      "file_name": "v6-oi_97ecdbff88a9baa9.jpg",
+      "source_sha256": "f8529781aed38574ef684f5811c508a5ba164e379594641084943446a7d8d798",
+      "encoded_sha256": "f8529781aed38574ef684f5811c508a5ba164e379594641084943446a7d8d798",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_9f66e07b6b64c7d7.jpg",
+      "file_name": "v6-oi_9f66e07b6b64c7d7.jpg",
+      "source_sha256": "8f99179d0b3e52bc29f6b4d06831d55efa092ae787c31375cd848ecc61b64645",
+      "encoded_sha256": "8f99179d0b3e52bc29f6b4d06831d55efa092ae787c31375cd848ecc61b64645",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_a5d8d88b9e3401af.jpg",
+      "file_name": "v6-oi_a5d8d88b9e3401af.jpg",
+      "source_sha256": "7a0bc123116d1a97673a04b47940c2360ac94eca9d6f39061ebf4ebeb60bd493",
+      "encoded_sha256": "7a0bc123116d1a97673a04b47940c2360ac94eca9d6f39061ebf4ebeb60bd493",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_ad0a8eaa969b27b4.jpg",
+      "file_name": "v6-oi_ad0a8eaa969b27b4.jpg",
+      "source_sha256": "8b6322dc4b8c19fd93f1579860c636feace5aa26716f1f630054f84e3ab810c0",
+      "encoded_sha256": "8b6322dc4b8c19fd93f1579860c636feace5aa26716f1f630054f84e3ab810c0",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_c40b4eb3732fbf03.jpg",
+      "file_name": "v6-oi_c40b4eb3732fbf03.jpg",
+      "source_sha256": "1cba3b5b666debbcf21a567b17550f89124c65a9ff31a052027e4d9836dcd79e",
+      "encoded_sha256": "1cba3b5b666debbcf21a567b17550f89124c65a9ff31a052027e4d9836dcd79e",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_c543966a1cf184c0.jpg",
+      "file_name": "v6-oi_c543966a1cf184c0.jpg",
+      "source_sha256": "39d8b5127ea49f6c4df4f7c3b5cd802ccce07523108c5af166f0bf106750bf3f",
+      "encoded_sha256": "39d8b5127ea49f6c4df4f7c3b5cd802ccce07523108c5af166f0bf106750bf3f",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_dd3e034e5955a237.jpg",
+      "file_name": "v6-oi_dd3e034e5955a237.jpg",
+      "source_sha256": "4e90f7659e8b4f590547508fd861e584a8094230289c46b2a41ad0b9438361f8",
+      "encoded_sha256": "4e90f7659e8b4f590547508fd861e584a8094230289c46b2a41ad0b9438361f8",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_dd7cef757716bfcb.jpg",
+      "file_name": "v6-oi_dd7cef757716bfcb.jpg",
+      "source_sha256": "945b5d2814e76fa1a6c932685fc31ab906a257fcdb0675fb462978971e62278d",
+      "encoded_sha256": "945b5d2814e76fa1a6c932685fc31ab906a257fcdb0675fb462978971e62278d",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_f070a3a128d2cadc.jpg",
+      "file_name": "v6-oi_f070a3a128d2cadc.jpg",
+      "source_sha256": "7df099d190a43547badfd541f6bc7208481f972cbc453670e2bc0927af237a97",
+      "encoded_sha256": "7df099d190a43547badfd541f6bc7208481f972cbc453670e2bc0927af237a97",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_f6edaf95cf136e83.jpg",
+      "file_name": "v6-oi_f6edaf95cf136e83.jpg",
+      "source_sha256": "6ef38d1c85d62917bc73e30f9f63f526721d05e1062313fdd51dd2eabad14641",
+      "encoded_sha256": "6ef38d1c85d62917bc73e30f9f63f526721d05e1062313fdd51dd2eabad14641",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_fb3fc680bc23bc0b.jpg",
+      "file_name": "v6-oi_fb3fc680bc23bc0b.jpg",
+      "source_sha256": "e43cf3c3853440b064115e4b633be128e44b9823f82e97aed3f9cda5a6408b54",
+      "encoded_sha256": "e43cf3c3853440b064115e4b633be128e44b9823f82e97aed3f9cda5a6408b54",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/oi_fbba0f9e83187f80.jpg",
+      "file_name": "v6-oi_fbba0f9e83187f80.jpg",
+      "source_sha256": "65cdade9b5b8cc55203947e8795bf3333edd7244bca849ce67138ea4d883a46b",
+      "encoded_sha256": "65cdade9b5b8cc55203947e8795bf3333edd7244bca849ce67138ea4d883a46b",
+      "boxes": 0
+    },
+    {
+      "source": "v6/train/pear640_DSC_1352_12kv2r1k_2.jpg",
+      "file_name": "v6-pear640_DSC_1352_12kv2r1k_2.jpg",
+      "source_sha256": "173c07a3012129a6f46ea4c0a8727e6ad6f2878d3c9cd9343571c7a6121430fb",
+      "encoded_sha256": "173c07a3012129a6f46ea4c0a8727e6ad6f2878d3c9cd9343571c7a6121430fb",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/pear640_DSC_1352_12kv2r1k_7.jpg",
+      "file_name": "v6-pear640_DSC_1352_12kv2r1k_7.jpg",
+      "source_sha256": "54dda4c50af0a026ec2df7d9f73eede7b2fc0cf01bc622320c022c9e7476e98b",
+      "encoded_sha256": "54dda4c50af0a026ec2df7d9f73eede7b2fc0cf01bc622320c022c9e7476e98b",
+      "boxes": 6
+    },
+    {
+      "source": "v6/train/pear640_DSC_1353_12kv2r2k_7.jpg",
+      "file_name": "v6-pear640_DSC_1353_12kv2r2k_7.jpg",
+      "source_sha256": "61d7dc91da0f73f3c23d171fe98be4907a459072e2af9b91e14f8dfa8fb07732",
+      "encoded_sha256": "61d7dc91da0f73f3c23d171fe98be4907a459072e2af9b91e14f8dfa8fb07732",
+      "boxes": 11
+    },
+    {
+      "source": "v6/train/pear640_DSC_1356_12kv2r5k_1.jpg",
+      "file_name": "v6-pear640_DSC_1356_12kv2r5k_1.jpg",
+      "source_sha256": "789f6c9deec8eb6fe3c629ce570368aac56fabac8838e6d44ca7d9d29d2b1af7",
+      "encoded_sha256": "789f6c9deec8eb6fe3c629ce570368aac56fabac8838e6d44ca7d9d29d2b1af7",
+      "boxes": 7
+    },
+    {
+      "source": "v6/train/pear640_DSC_1358_12kv2r7k_10.jpg",
+      "file_name": "v6-pear640_DSC_1358_12kv2r7k_10.jpg",
+      "source_sha256": "4b210648bb26219b46c44ed0ecf1f06e856505e156d3b4d7cad12bc339418e15",
+      "encoded_sha256": "4b210648bb26219b46c44ed0ecf1f06e856505e156d3b4d7cad12bc339418e15",
+      "boxes": 4
+    },
+    {
+      "source": "v6/train/pear640_DSC_1361_12kv2rk10_8.jpg",
+      "file_name": "v6-pear640_DSC_1361_12kv2rk10_8.jpg",
+      "source_sha256": "230dacc1d582c78e1ac7e29803539480d9a517b3d1890e05c321fd033d7bf9cb",
+      "encoded_sha256": "230dacc1d582c78e1ac7e29803539480d9a517b3d1890e05c321fd033d7bf9cb",
+      "boxes": 3
+    },
+    {
+      "source": "v6/train/pear640_DSC_1363_12kv2r13k_11.jpg",
+      "file_name": "v6-pear640_DSC_1363_12kv2r13k_11.jpg",
+      "source_sha256": "c0edf75cf257d717583f3c5e19d6454a7d56d3f7b139911a8b8f8977ba371d8a",
+      "encoded_sha256": "c0edf75cf257d717583f3c5e19d6454a7d56d3f7b139911a8b8f8977ba371d8a",
+      "boxes": 5
+    },
+    {
+      "source": "v6/train/pear640_DSC_1366_12kv2r16k_4.jpg",
+      "file_name": "v6-pear640_DSC_1366_12kv2r16k_4.jpg",
+      "source_sha256": "6fe90f3b455d20b17dcb6228c37ed15f5ef491cfb175a18791e7c1052477ce91",
+      "encoded_sha256": "6fe90f3b455d20b17dcb6228c37ed15f5ef491cfb175a18791e7c1052477ce91",
+      "boxes": 7
+    },
+    {
+      "source": "v6/train/pear640_DSC_1372_12kv2r23k_10.jpg",
+      "file_name": "v6-pear640_DSC_1372_12kv2r23k_10.jpg",
+      "source_sha256": "1d35ce60701b70e0642a407080ba4992001c82ae09008dd9e0f23dfc450c64de",
+      "encoded_sha256": "1d35ce60701b70e0642a407080ba4992001c82ae09008dd9e0f23dfc450c64de",
+      "boxes": 8
+    },
+    {
+      "source": "v6/train/pear640_DSC_1375_12kv3r2k_6.jpg",
+      "file_name": "v6-pear640_DSC_1375_12kv3r2k_6.jpg",
+      "source_sha256": "f01b4811dbc52bec759a86f9ca7c7d298be3fe6c662042d7c572d924c4fc9bae",
+      "encoded_sha256": "f01b4811dbc52bec759a86f9ca7c7d298be3fe6c662042d7c572d924c4fc9bae",
+      "boxes": 17
+    },
+    {
+      "source": "v6/train/pear640_DSC_1380_12kv3r7k_11.jpg",
+      "file_name": "v6-pear640_DSC_1380_12kv3r7k_11.jpg",
+      "source_sha256": "d7cd341ade6a9397ea26d89a82cd82cf247cf74a1fb628f7a9746253793c0c17",
+      "encoded_sha256": "d7cd341ade6a9397ea26d89a82cd82cf247cf74a1fb628f7a9746253793c0c17",
+      "boxes": 10
+    },
+    {
+      "source": "v6/train/pear640_DSC_1386_12kv3r14k_0.jpg",
+      "file_name": "v6-pear640_DSC_1386_12kv3r14k_0.jpg",
+      "source_sha256": "d448ef122d70a0eba6cd3b3be714f762ff575e9f5ac1d81ed798f0d7348e3d33",
+      "encoded_sha256": "d448ef122d70a0eba6cd3b3be714f762ff575e9f5ac1d81ed798f0d7348e3d33",
+      "boxes": 6
+    },
+    {
+      "source": "v6/train/pear640_DSC_1388_12kv3r17k_12.jpg",
+      "file_name": "v6-pear640_DSC_1388_12kv3r17k_12.jpg",
+      "source_sha256": "0d03bf84346ceb3782751a0a4fb57c6eb81c344fa3ee7d0de3db75df91e3877e",
+      "encoded_sha256": "0d03bf84346ceb3782751a0a4fb57c6eb81c344fa3ee7d0de3db75df91e3877e",
+      "boxes": 7
+    },
+    {
+      "source": "v6/train/pear640_DSC_1389_12kv3r18k_8.jpg",
+      "file_name": "v6-pear640_DSC_1389_12kv3r18k_8.jpg",
+      "source_sha256": "035311bca8db6d89d33d022397efa58230a49f326cfd037cc7fecadb6f3c0e0b",
+      "encoded_sha256": "035311bca8db6d89d33d022397efa58230a49f326cfd037cc7fecadb6f3c0e0b",
+      "boxes": 15
+    },
+    {
+      "source": "v6/train/pear640_DSC_1391_12kv3r20k_10.jpg",
+      "file_name": "v6-pear640_DSC_1391_12kv3r20k_10.jpg",
+      "source_sha256": "8c4c1f8419b4f861a9231e02203c00644d6bc595ccc468fbeb4c9f60137fdbc4",
+      "encoded_sha256": "8c4c1f8419b4f861a9231e02203c00644d6bc595ccc468fbeb4c9f60137fdbc4",
+      "boxes": 16
+    },
+    {
+      "source": "v6/train/pear640_DSC_1398_12kv4r3k_3.jpg",
+      "file_name": "v6-pear640_DSC_1398_12kv4r3k_3.jpg",
+      "source_sha256": "8c02a5593527369adbfc459d86ee4bd21e25104a1420b11116c4e39761daa365",
+      "encoded_sha256": "8c02a5593527369adbfc459d86ee4bd21e25104a1420b11116c4e39761daa365",
+      "boxes": 6
+    },
+    {
+      "source": "v6/train/pear640_DSC_1401_12kv4r6k_3.jpg",
+      "file_name": "v6-pear640_DSC_1401_12kv4r6k_3.jpg",
+      "source_sha256": "801a60e452bb33bdb9bc04223e9a1d0832852db1b9ebecc03175c6f2432bd037",
+      "encoded_sha256": "801a60e452bb33bdb9bc04223e9a1d0832852db1b9ebecc03175c6f2432bd037",
+      "boxes": 9
+    },
+    {
+      "source": "v6/train/pear640_DSC_1402_12kv4r7k_4.jpg",
+      "file_name": "v6-pear640_DSC_1402_12kv4r7k_4.jpg",
+      "source_sha256": "153b4ee2433c162514db09efcf0c6d17237007e5fa18ba0758cd538086927a55",
+      "encoded_sha256": "153b4ee2433c162514db09efcf0c6d17237007e5fa18ba0758cd538086927a55",
+      "boxes": 11
+    },
+    {
+      "source": "v6/train/pear640_DSC_1403_12kv4r8k_1.jpg",
+      "file_name": "v6-pear640_DSC_1403_12kv4r8k_1.jpg",
+      "source_sha256": "4a5b895eb613833a2df169964c52d5f92bf5b5084d019514881c44c75bf328d7",
+      "encoded_sha256": "4a5b895eb613833a2df169964c52d5f92bf5b5084d019514881c44c75bf328d7",
+      "boxes": 2
+    },
+    {
+      "source": "v6/train/pear640_DSC_1403_12kv4r8k_5.jpg",
+      "file_name": "v6-pear640_DSC_1403_12kv4r8k_5.jpg",
+      "source_sha256": "239a0e283804255231c4516f6f3aa26b2f2b4e7f732fe2ce632b5359ef5efe6c",
+      "encoded_sha256": "239a0e283804255231c4516f6f3aa26b2f2b4e7f732fe2ce632b5359ef5efe6c",
+      "boxes": 11
+    },
+    {
+      "source": "v6/train/pear640_DSC_1406_12kv4r11k_7.jpg",
+      "file_name": "v6-pear640_DSC_1406_12kv4r11k_7.jpg",
+      "source_sha256": "e783e83861cf089497b97fa048db79bf507b78fbaecc29dbcc49d2c86fca659d",
+      "encoded_sha256": "e783e83861cf089497b97fa048db79bf507b78fbaecc29dbcc49d2c86fca659d",
+      "boxes": 17
+    },
+    {
+      "source": "v6/train/pear640_DSC_1411_12kv4r16k_1.jpg",
+      "file_name": "v6-pear640_DSC_1411_12kv4r16k_1.jpg",
+      "source_sha256": "87890a4e299636e7f78dcafc5f65d5378ada299b662f22251c6daf236a944d9c",
+      "encoded_sha256": "87890a4e299636e7f78dcafc5f65d5378ada299b662f22251c6daf236a944d9c",
+      "boxes": 5
+    }
+  ],
+  "validation_annotations_sha256": "2bfefe4c36ab2c3562587e3ce796068204b066a36d5e5cbe6bb7b4bc904ed690",
+  "own_photos_attested": false
+}

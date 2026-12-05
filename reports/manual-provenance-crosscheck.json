@@ -1,0 +1,48 @@
+{
+  "v6_data_archive_sha256": "a01cd57efd90a97a79774ece7c1049be891d322e2aeaf1f3cc174557e410fa7e",
+  "v6_data_images_screened": 320,
+  "v6_data_skipped": [
+    {
+      "file": "valid/oi_89ed54d428adb296.jpg",
+      "reason": "Expected one static fruit image within the project size limit."
+    }
+  ],
+  "v6_known_source_matches": [
+    {
+      "manual_file": "images/train/apple_001.jpg",
+      "manual_split": "train",
+      "v6_file": "test/oi_d063738ddb1cd0b7.jpg",
+      "v6_split": "test",
+      "distance": 0,
+      "identical_bytes": false
+    },
+    {
+      "manual_file": "images/train/orange_019.jpg",
+      "manual_split": "train",
+      "v6_file": "valid/oi_cf2db30d704d71e4.jpg",
+      "v6_split": "valid",
+      "distance": 0,
+      "identical_bytes": false
+    }
+  ],
+  "within_ordinary_possible_similar_pairs": [
+    {
+      "first": "images/train/background_013.jpg",
+      "second": "images/train/background_029.jpg",
+      "distance": 0,
+      "identical_bytes": false
+    },
+    {
+      "first": "images/train/banana_002.jpg",
+      "second": "images/train/banana_026.jpg",
+      "distance": 0,
+      "identical_bytes": true
+    },
+    {
+      "first": "images/train/banana_020.jpg",
+      "second": "images/train/banana_027.jpg",
+      "distance": 0,
+      "identical_bytes": true
+    }
+  ]
+}
