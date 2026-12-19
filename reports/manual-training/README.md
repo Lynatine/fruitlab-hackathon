@@ -1,49 +1,47 @@
-# Дообучение RF-DETR на внешней выборке с ручной разметкой
+# RF-DETR Nano on team annotations
 
-Оба прогона стартовали с проверенных весов RF-DETR v6. Обучили голову и остальные незамороженные слои на Apple GPU. В каждом прогоне было 3 эпохи, batch 8, вход 384 px, learning rate 0,00005, seed 20261205, замороженный энкодер DINOv2 и EMA. Итоговый чекпойнт выбран библиотекой по EMA mAP50–95 на общей части `val`. Этот набор участвовал в выборе эпохи. Отдельно проверили те же веса на публичном наборе из 163 фото.
+[Full evaluation](../../docs/REPORT.md) · [Mixed-data experiment](../universal-rehearsal.md)
 
-## Данные и происхождение
+We fine-tuned the Nano v6 checkpoint twice with the DINOv2 encoder frozen. Both runs used Apple MPS, three epochs, batch size 8, 384 px inputs, a learning rate of 0.00005 and seed 20261205. The trainer selected an exponential moving average checkpoint using validation mAP@50–95.
 
-В `ordinary.zip` было 197 обучающих и 80 проверочных кадров. Удалили из `train` две побайтные копии бананов и два уменьшенных фото, совпадающих с Open Images из публичной проверки. Осталось 193 кадра для обучения и 80 для проверки. `ordinary` и `augmented_mild` имеют одинаковую разметку и побайтно одинаковые `val`. В подготовленном `augmented_mild` 57 изменённых изображений из 193 (30 смазанных, 14 затемнённых, 13 с шумом). `fruits_yolo_csv.zip` проверили отдельно. В нём на 11 обучающих смешанных фото меньше и другая разметка кадра `mixed_005.jpg` в валидации. Для парного сравнения использован более поздний разрез.
+The team manually annotated photos from external sources. After removing two exact duplicates and two matches to the public benchmark, 193 training images and 80 validation images remained. The Mild variant changed the pixels of 57 training photos (30 blurred, 14 darkened, 13 noisy). Both variants used the same labels and identical validation images. [Dataset audit](../manual-data-audit.json) · [Source checks](../manual-provenance-crosscheck.json)
 
-Шесть кадров в манифесте явно отмечены как Wikimedia. Ещё один кадр из папки `fruits/fake` повторяет известное фото грейпфрута с Wikimedia с другим разрешением. Обе копии остались в обучающем экспериментальном наборе. В `val` их нет. Фотографии из этой выборки найдены в интернете и размечены вручную. Все кадры этой проверки внешние. Этот опыт не является обучением и оценкой на собственной съёмке. [Аудит архивов](../manual-data-audit.json) · [Сверка с публичными данными](../manual-provenance-crosscheck.json)
+## Fixed threshold comparison
 
-## Протокол проверки
+All runs used confidence 0.35, NMS at 0.70, hand verification and CLIP with a 0.03 margin. AP uses final predictions. Low light uses gamma 1.65 and brightness 0.80. Blur uses a 5 px motion kernel and Gaussian noise with a standard deviation of 8 on the 0–255 scale. Both stress tests reuse the 80 validation scenes.
 
-Все кандидаты и исходный v6 прошли одинаковую обработку на CPU с порогом 0,35, NMS 0,70, условной проверкой маской руки и CLIP ViT-B/32 с зазором 0,03. Для совпадения рамок использовался IoU 0,50. mAP в этих таблицах относится к окончательным рамкам после рабочего порога и фильтров. Скопированные метрики тренера рассчитаны отдельно.
+| Set | Detector | Total-count MAE ↓ | Macro F1 ↑ | mAP@50 | mAP@50–95 | Exact total |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Validation (80) | v6 | 1.350 | 69.11% | 0.574 | 0.412 | 45/80 |
+| Validation (80) | Ordinary | 1.325 | 73.63% | 0.702 | 0.526 | 42/80 |
+| Validation (80) | Mild | 1.288 | 73.92% | 0.705 | 0.528 | 43/80 |
+| Low light (80) | v6 | 1.425 | 65.95% | 0.539 | 0.390 | 44/80 |
+| Low light (80) | Ordinary | 1.300 | 72.69% | 0.688 | 0.512 | 44/80 |
+| Low light (80) | Mild | 1.263 | 72.01% | 0.678 | 0.507 | 47/80 |
+| Blur + noise (80) | v6 | 1.400 | 63.77% | 0.515 | 0.369 | 43/80 |
+| Blur + noise (80) | Ordinary | 1.363 | 70.01% | 0.663 | 0.503 | 45/80 |
+| Blur + noise (80) | Mild | 1.400 | 70.05% | 0.658 | 0.495 | 45/80 |
+| Public (163) | v6 | 0.393 | 76.11% | 0.717 | 0.567 | 130/163 |
+| Public (163) | Ordinary | 0.497 | 77.52% | 0.779 | 0.613 | 126/163 |
+| Public (163) | Mild | 0.509 | 75.96% | 0.767 | 0.610 | 125/163 |
 
-Синтетические проверки изменяют только пиксели тех же 80 кадров. При слабом свете используется гамма 1,65 и множитель яркости 0,80. При смазе используется ядро 5 px и нормальный шум с σ = 8 на шкале 0–255. Угол и шум воспроизводятся от имени кадра и зерна 20261205. Это стресс-копии общей валидации. Публичный набор проверялся без этих изменений.
+Mild had the lowest validation error on clean and darkened images. The starting checkpoint counted best on the public set. At this threshold, both adaptations found 31 true pears there, up from 22, but false pear detections increased from 6 to 27 and 30 respectively. We then selected thresholds using clean validation Macro F1. [Threshold search](../manual-threshold-selection.json)
 
-## Результаты
+| Run | Validation | Public | Training |
+| --- | --- | --- | --- |
+| Starting checkpoint | [80](v6-evaluation.json) | [163](v6-public.json) | [v6](https://www.kaggle.com/code/sigmaborov/fruit-clean-rfdetr-nano-vs-grounding-dino) |
+| Ordinary | [80](ordinary/evaluation.json) | [163](ordinary/public.json) | [Settings](ordinary/experiment-settings.json) · [Epochs](ordinary/metrics.csv) |
+| Mild | [80](augmented_mild/evaluation.json) | [163](augmented_mild/public.json) | [Settings](augmented_mild/experiment-settings.json) · [Epochs](augmented_mild/metrics.csv) |
 
-| Набор | Детектор + CLIP | MAE подсчёта ↓ | Macro F1 ↑ | mAP50 | mAP50–95 | Точный общий счёт |
-|---|---|---:|---:|---:|---:|---:|
-| Проверочные 80, обычные фото | Исходный v6 | 1,350 | 69,11% | 0,574 | 0,412 | 45/80 |
-| | v6 после `ordinary` | 1,325 | 73,63% | 0,702 | 0,526 | 42/80 |
-| | v6 после `augmented_mild` | 1,288 | 73,92% | 0,705 | 0,528 | 43/80 |
-| Проверочные 80, слабый свет | Исходный v6 | 1,425 | 65,95% | 0,539 | 0,390 | 44/80 |
-| | v6 после `ordinary` | 1,300 | 72,69% | 0,688 | 0,512 | 44/80 |
-| | v6 после `augmented_mild` | 1,263 | 72,01% | 0,678 | 0,507 | 47/80 |
-| Проверочные 80, смаз и шум | Исходный v6 | 1,400 | 63,77% | 0,515 | 0,369 | 43/80 |
-| | v6 после `ordinary` | 1,363 | 70,01% | 0,663 | 0,503 | 45/80 |
-| | v6 после `augmented_mild` | 1,400 | 70,05% | 0,658 | 0,495 | 45/80 |
-| Публичные 163 | Исходный v6 | 0,393 | 76,11% | 0,717 | 0,567 | 130/163 |
-| | v6 после `ordinary` | 0,497 | 77,52% | 0,779 | 0,613 | 126/163 |
-| | v6 после `augmented_mild` | 0,509 | 75,96% | 0,767 | 0,610 | 125/163 |
+## Experiment commands
 
-При одинаковом пороге адаптация на `augmented_mild` дала минимальный MAE на обычной и тёмной версиях проверочного набора. На версиях со смазом и шумом минимальный MAE у `ordinary`. На публичном наборе исходный v6 с CLIP дал самый точный счёт. Обе адаптации нашли больше груш на публичных кадрах (31 против 22), но ложных рамок груш стало 27 и 30 соответственно вместо 6. Обе адаптации завершены и сохранены для повторения опыта. Дополнительный подбор рабочего порога для приложения записан отдельно. [Подбор порога](../manual-threshold-selection.json)
+These commands document the original experiment. They require the three external data archives named below, the [public dataset](../../benchmarks/prepare_common_fruit_test.py) with images and labels at `dataset/public163`, and the [release installation](../../README.md#quick-start). The archives are not included. The CSV archive is used for a data comparison only.
 
-[Исходный v6, 80 фото](v6-evaluation.json) · [Исходный v6, 163 фото](v6-public.json) · [Ordinary, проверка 80](ordinary/evaluation.json) · [Ordinary, проверка 163](ordinary/public.json) · [Mild, проверка 80](augmented_mild/evaluation.json) · [Mild, проверка 163](augmented_mild/public.json)
-
-Для каждой адаптации в отчётах сохранены хеш итоговых весов, параметры тренера, эпохи и журнал. Полные локальные веса находятся в `runs/manual-comparison/ordinary/checkpoint_best_total.pth` и `runs/manual-comparison/augmented_mild/checkpoint_best_total.pth`.
-
-## Воспроизведение
-
-Запускайте из корня FruitLab-Submission на машине с Python 3.12 и установленными `requirements-web.txt`, `rfdetr[train]==1.13.0`, `opencv-python==5.1.0.95` и PyYAML. Для Apple GPU нужен PyTorch с MPS. На CPU поддерживается `--device cpu`, результат и время могут отличаться.
+Run from the repository root with Python 3.12 and the additional training packages `rfdetr[train]==1.13.0`, `opencv-python==5.1.0.95` and `PyYAML`. The recorded runs used MPS. The trainer also accepts `--device cpu`.
 
 ```bash
 export HF_HUB_OFFLINE=1 PYTORCH_ENABLE_MPS_FALLBACK=1
-public=../.fruitlab/benchmarks/common-heldout-candidate
+public=dataset/public163
 root=runs/manual-reproduce
 weights=.fruitlab/pretrained/v6
 
@@ -71,6 +69,6 @@ for candidate in ordinary augmented_mild; do
     --checkpoint "$checkpoint" --public-dataset "$public" --profile clean \
     --output "$root/$candidate-public"
 done
-```
 
-Для повторения проверки пересечений нужна та же локальная копия публичного набора `common-heldout-candidate` из предыдущего прогона, включая разметку. [Подготовка публичного набора](../../benchmarks/prepare_common_fruit_test.py)
+.venv/bin/python -m benchmarks.select_manual_threshold --runs "$root" --variants ordinary augmented_mild --output "$root/threshold-selection.json"
+```

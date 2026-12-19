@@ -1,103 +1,63 @@
 # FruitLab
 
-Локальное приложение для подсчёта яблок, бананов, груш и апельсинов по фотографии. Оно показывает расположение, класс и уверенность каждой детекции, считает плоды по классам и сохраняет выбранную сцену в SQLite. Из истории можно открыть фотографию с рамками и скачать отдельную запись или всю историю в CSV и JSON.
+**AtomAI Hack 2026 · Second-degree prize (призёр II степени)**
 
-## Запуск
+FruitLab counts apples, bananas, pears and oranges in a photo. Every fruit in the total has a bounding box and a confidence score, so you can check what the model counted. The app runs locally on CPU and saves results to SQLite for review or export to CSV and JSON.
 
-В уже подготовленной локальной папке выполните `./run-web.sh` и откройте `http://127.0.0.1:8765/`. На первом фото модель загружает веса. Инференс выполняется на CPU и работает локально после подготовки весов и зависимостей.
+**284 of 367 photos** had the correct total count on the organizer dataset. The model achieved **80.83% Macro F1** for detection and **0.151 mean absolute error per class per photo** for counting.
 
-Версия сдачи фиксируется тегом `hackathon-v1`. Для установки из клона Git готовых весов, Git и Python 3.12 достаточно.
+[Quick start](#quick-start) · [Evaluation](docs/REPORT.md) · [Model weights](https://github.com/Lynatine/fruitlab-hackathon/releases/tag/hackathon-v1) · [Русская версия](docs/README.ru.md)
+
+![FruitLab draws one banana box and two orange boxes. A lemon next to the oranges remains unmarked.](docs/assets/fruitlab-demo.jpg)
+
+*Try the [sample photo](examples/images/trolley.jpg). The lemon stays out of the count. [Photo credit and labels](examples/README.md).*
+
+## Quick start
+
+Use Python 3.12, Git and a POSIX shell. The installer downloads an 819 MB archive from the GitHub release and verifies its SHA-256 checksum and all five weight files.
 
 ```sh
-git checkout hackathon-v1
+git clone https://github.com/Lynatine/fruitlab-hackathon.git
+cd fruitlab-hackathon
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements-web.txt
 .venv/bin/python scripts/install_weights.py
 ./run-web.sh
 ```
 
-Установщик скачивает из GitHub Release архив `fruitlab-release-weights.tar.gz` и проверяет SHA‑256 архива и каждого из пяти файлов. Если архив уже скачан, передайте его путь первым аргументом. Проверка уже установленных весов запускается командой `.venv/bin/python scripts/install_weights.py --check`. При упаковке двух дообученных чекпойнтов локальные пути в метаданных приведены к относительным. Тензоры сохранены побайтно. [Соответствие хешей](reports/checkpoint-packaging.json)
+Open [localhost:8765](http://127.0.0.1:8765/) and upload `examples/images/trolley.jpg`. The first request loads the models. The interface is in Russian. Choose **Сохранить** to save a result and **История** to review or export it.
 
-Исходные Nano и маска руки взяты из архива [Fruit Hackathon v6](https://www.kaggle.com/code/sigmaborov/fruit-clean-rfdetr-nano-vs-grounding-dino), CLIP ViT-B/32 из официального релиза OpenAI. Nano для бананов продолжает обучение исходных весов v6 на **193 фото из внешнего набора, размеченного командой**. Small для яблок, груш и апельсинов дообучен с весов COCO на **364 фото** (192 кадра с ручной разметкой и 172 тренировочных кадра из открытого бенчмарка Fruit Hackathon v6). Условия, команды и журналы обучения сохранены. [Обучение Nano](reports/manual-training/README.md) · [Обучение Small](reports/universal-small.md)
-
-`./run-web.sh --port 8766 --database .fruitlab/web/demo.sqlite3` запускает отдельный демонстрационный экземпляр. Основная база по умолчанию находится в `.fruitlab/web/fruitlab.sqlite3`. Приложение сохраняет JPEG для просмотра, дату, рамки и счёт. Координаты относятся к исходному изображению после применения EXIF-ориентации.
-
-## Как работает модель
-
-1. Два детектора семейства **RF-DETR** получают одно фото. Для недоэкспонированного фото сначала применяется гамма **0,74**, исходник остаётся в интерфейсе. Small с входом 512 даёт рамки яблок, груш и апельсинов. Nano с входом 384 даёт рамки бананов. Порог отбора кандидатов каждого детектора — **0,35**.
-2. NMS с IoU **0,70** удаляет сильно перекрывающиеся рамки в каждом прогоне. В частных случаях повторный проход с маской DeepLabV3 проверяет слабую рамку, которая захватывает руку.
-3. CLIP ViT-B/32 сравнивает кропы рамок апельсина с подсказками целого апельсина, лимона, разрезанного цитруса, мандарина и грейпфрута. Рамка удаляется, если лучшая альтернатива опережает целый апельсин более чем на **0,03**.
-4. Рабочие пороги выбирались на внешней валидационной выборке, размеченной командой. Яблоко **0,35**, банан **0,425**, груша **0,525**, апельсин **0,35**. После объединения применяется NMS **0,70**. Каждая оставшаяся рамка даёт один плод в счёте. В плотной группе повторный прогон в двух масштабах (384 и 512) добавляет максимум один банан, если обе вырезки его подтверждают. Очень плотные связки всё ещё могут недосчитываться.
-
-Пороги, NMS, фильтр и SHA‑256 весов фиксируются до открытия официального набора. Приложение и пакетный прогон используют одну реализацию. [Конфигурация релиза](configs/release.json) · [Отчёт подбора порога](reports/manual-threshold-selection.json)
-
-## Данные и проверка качества
-
-Публичный диагностический тест на 163 уникальных кадрах объединяет Open Images, Objects365 и часть теста из открытого архива Fruit Hackathon v6 после устранения точных дублей. У финальной версии MAE **0,368**, Macro F1 **81,44%**, у исходного v6 с CLIP — **0,393** и **76,11%**. На 80 внешних проверочных кадрах с разметкой команды гибрид с проверкой связок получил **0,900** и **81,47%** против **1,350** и **69,11%** у исходного v6 с CLIP. При искусственном слабом свете на 163 кадрах коррекция яркости уменьшила MAE гибрида с **0,497 до 0,436**. 80 внешних проверочных кадров использовались для выбора чекпойнтов и порогов. Публичный набор участвовал в сравнении вариантов. Итоговый набор организаторов оценивается отдельно. [Точный отчёт релиза на 80 кадрах с разметкой команды](reports/hackathon-v1-team80.json) · [Точный отчёт релиза на 163 публичных кадрах](reports/hackathon-v1-public163.json) · [Разбор результатов](docs/REPORT.md)
-
-| Профиль | Внешняя валидация с разметкой команды, 80 | Публичная проверка, 163 |
-|---|---:|---:|
-| Исходные кадры | 0,925 → **0,900** | 0,368 → **0,368** |
-| Искусственно слабый свет | 1,050 → **1,025** | 0,436 → **0,436** |
-| Искусственный смаз и шум | 1,050 → **1,050** | 0,491 → **0,491** |
-
-В таблице MAE общего счёта до и после проверки связок. [Поклассовые результаты](reports/banana-robustness.json)
-
-### Внешние фотографии с разметкой команды
-
-Участник команды вручную подготовил YOLO-разметку для четырёх классов на фотографиях из внешних источников. Эти фотографии указаны как внешние данные и не заявлены как собственная съёмка для обязательного минимума. В архиве `ordinary.zip` исходно 197 обучающих и 80 проверочных кадров. Перед обучением убраны два точных дубля и два подтверждённых совпадения с Open Images. Проверочные кадры не использовались для обновления весов.
-
-| Часть | Всего | С фруктами | Фон | Яблоко | Банан | Груша | Апельсин |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Обучение Nano | 193 | 156 | 37 | 124 | 84 | 186 | 106 |
-| Валидация | 80 | 67 | 13 | 99 | 80 | 59 | 93 |
-
-Аудит выявил кадры с подтверждёнными внешними совпадениями, включая Wikimedia. На 80 проверочных кадрах MAE по формуле организаторов составляет **0,300**, а MAE общего счёта — **0,900**. Результаты отдельного прогона на 367 фото организаторов приведены ниже. [Аудит данных](reports/manual-data-audit.json) · [Подтверждённые совпадения](reports/manual-provenance-crosscheck.json)
-
-### Проверка на наборе организаторов
-
-Контрольный прогон выполнен на зафиксированном релизе `hackathon-v1` с [релизной конфигурацией](configs/release.json). Из 367 фотографий в архиве обработано 366. Один двухкадровый файл с расширением JPG приложение отклонило. В оценке на всех 367 кадрах он учтён как кадр без предсказаний.
-
-**MAE по четырём классам — 0,151 · Macro F1 — 80,83% · mAP50 — 74,76% · mAP50–95 — 57,11%.** Общий счёт совпал с разметкой на 284 из 367 кадров.
-
-| Класс | MAE подсчёта | Precision | Recall | F1 |
-|---|---:|---:|---:|---:|
-| Яблоко | 0,193 | 72,87% | 86,16% | 78,96% |
-| Банан | 0,057 | 94,05% | 92,40% | 93,22% |
-| Груша | 0,243 | 70,66% | 70,24% | 70,45% |
-| Апельсин | 0,112 | 89,52% | 73,44% | 80,69% |
-
-MAE рассчитана отдельно для каждого класса и усреднена по четырём классам. Precision, Recall и F1 рассчитаны при IoU 0,50. Медиана обработки — 0,186 с на фото на CPU Mac ARM64 с 10 логическими ядрами.
-
-Из 367 кадров у шести найдено совпадение с обучающими фото или их производными, ещё у 37 — с предыдущими проверочными выборками. На 324 кадрах без найденных пересечений MAE по четырём классам — **0,159**, Macro F1 — **79,08%**.
-
-### Команды проверки
+For a folder of photos, run the same pipeline from the command line.
 
 ```sh
-.venv/bin/python -m unittest discover -s tests -v
-.venv/bin/python -m fruitlab.release_batch "/путь/к/366 поддерживаемым фото" --output runs/official
-.venv/bin/python -m fruitlab.release_batch "/путь/к/своим/images" \
-  --labels "/путь/к/своим/labels" --output runs/team-validation
+.venv/bin/python -m fruitlab.release_batch examples/images --output runs/demo
 ```
 
-У отрицательного кадра в размеченном наборе должен быть пустой YOLO-файл. При наличии разметки отчёт включает mAP50, mAP50–95, Precision, Recall и F1 по классам, Macro F1 и MAE счёта. Рабочие Precision, Recall и F1 используют IoU **0,50** и фиксированные пороги каждого класса из релизного конфига. AP по рамкам рабочего режима и сырым ранжированным рамкам после выбора детектора для каждого класса указан отдельно. Для контрольного COCO-набора сопоставляем фотографии и предсказания по именам в `annotations.json`. [Проверенные сценарии приложения](reports/release-web-smoke.json)
+Open `runs/demo/predictions.json` for counts and boxes. Each run needs a fresh output directory. [Labeled evaluation, tests and troubleshooting](docs/OWN_DATA.md)
 
-## Структура
+## Why two detectors?
 
-| Папка | Содержимое |
-|---|---|
-| `fruitlab/` | Веб-приложение, интерфейс, база, метрики, пакетный прогон |
-| `benchmarks/` | Подготовка данных, обучение и воспроизведение экспериментов |
-| `configs/` | Настройки сдаваемой модели и ранее проверенных вариантов |
-| `tests/` | Проверки HTTP API, хранения и экспорта |
-| `reports/` | Метрики, конфиги прогонов и протоколы |
-| `docs/` | Сценарий защиты и отчёт о работе |
+A model that counted well on our validation photos made more mistakes on another set. We compared the errors by class and kept **RF-DETR Small** for apples, pears and oranges and **RF-DETR Nano** for bananas. On 163 public images, the combined pipeline made an average total-count error of **0.368** fruit per image, compared with **0.380** for Nano and **0.417** for Small. [Experiment details](docs/REPORT.md#model-selection)
 
-## Командная работа и источники
+Three recurring errors shaped the rest of the [pipeline](fruitlab/web.py).
 
-В проекте мы подготовили и проверили разметку, дообучили детекторы, сравнили варианты на чистых и усложнённых кадрах и собрали приложение с историей, экспортом и пакетным прогоном. Настройки, журналы и результаты проверок приложены к репозиторию.
+- **Lemons counted as oranges.** [CLIP](benchmarks/orange_clip_verifier.py) checks orange candidates against alternative descriptions. On an earlier 88-image experiment, false orange detections fell from 30 to 9 while all 35 correct detections survived.
+- **Bananas hidden in bunches.** [Two crop sizes](fruitlab/banana_refine.py) must agree before the system adds a missed banana. It can recover at most one per photo.
+- **Dark scenes.** [Exposure correction](fruitlab/exposure.py) brightens only underexposed inputs. The app displays the original photo so the result remains easy to inspect.
 
-- RF-DETR Nano и v6. Исходная реализация Roboflow, дообученные стартовые веса взяты из открытого архива Fruit Hackathon v6. [RF-DETR](https://github.com/roboflow/rf-detr) · [Исходный ноутбук Fruit Hackathon v6](https://www.kaggle.com/code/sigmaborov/fruit-clean-rfdetr-nano-vs-grounding-dino)
-- Маска руки. [Hands Segmentation PyTorch](https://github.com/guglielmocamporese/hands-segmentation-pytorch)
-- Текстовый фильтр. [OpenAI CLIP](https://github.com/openai/CLIP)
-- Источники проверочных фото. [Open Images](https://storage.googleapis.com/openimages/web/index.html) · [Objects365](https://www.objects365.org/) · [Тестовые материалы v6](https://www.kaggle.com/datasets/sigmaborov/fruit-hackathon-clean-benchmark)
+## Results
+
+We evaluated the [frozen release](https://github.com/Lynatine/fruitlab-hackathon/tree/hackathon-v1) against the organizers’ annotations. Precision and recall use an IoU threshold of 0.50. The table reports AP for the boxes returned by the app.
+
+| Organizer images | Count MAE per class ↓ | Macro F1 ↑ | mAP@50 ↑ | mAP@50–95 ↑ |
+| --- | ---: | ---: | ---: | ---: |
+| All 367 | 0.151 | 80.83% | 74.76% | 57.11% |
+| 324 without known overlap | 0.159 | 79.08% | 72.47% | 54.93% |
+
+We found six images related to training data and 37 related to earlier evaluation sets. The second row excludes both groups. One multi-frame file was scored with zero predictions. [Per-class results and limitations](docs/REPORT.md#organizer-evaluation) · [Run metrics](reports/hackathon-v1-organizer367.json)
+
+## Team and credits
+
+We built FruitLab as a two-person team. [@Lynatine](https://github.com/Lynatine) compared detectors, fine-tuned the models and built the web app and batch evaluation workflow. Ivan prepared the datasets and manually annotated the four fruit classes on photographs from external sources.
+
+We fine-tuned [Nano](reports/manual-training/README.md) from the [Fruit Hackathon v6](https://www.kaggle.com/code/sigmaborov/fruit-clean-rfdetr-nano-vs-grounding-dino) checkpoint and [Small](reports/universal-small.md) from COCO weights. The project uses [RF-DETR](https://github.com/roboflow/rf-detr), [OpenAI CLIP](https://github.com/openai/CLIP) and [hand segmentation](https://github.com/guglielmocamporese/hands-segmentation-pytorch). [Data sources and training logs](docs/REPORT.md#training-data)

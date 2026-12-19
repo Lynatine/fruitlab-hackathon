@@ -1,0 +1,100 @@
+{
+  "weights_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "prompts": {
+    "whole_orange": [
+      "a photo of a whole orange fruit with intact peel",
+      "a photo of an uncut sweet orange fruit"
+    ],
+    "lemon": [
+      "a photo of a whole yellow lemon",
+      "a photo of a lemon fruit"
+    ],
+    "cut_citrus": [
+      "a photo of sliced citrus fruit showing the inside",
+      "a photo of a cut half of an orange or a grapefruit"
+    ],
+    "grapefruit": [
+      "a photo of a whole grapefruit fruit",
+      "a photo of an uncut grapefruit"
+    ],
+    "mandarin": [
+      "a photo of a mandarin or tangerine fruit",
+      "a photo of a whole small clementine fruit"
+    ],
+    "other": [
+      "a crop of food or an object that is not a citrus fruit",
+      "a photo of other fruit or vegetables"
+    ]
+  },
+  "padding": 0.12,
+  "detector": "RF-DETR Nano v6",
+  "dataset": "Open Images + Objects365",
+  "images": 88,
+  "metrics": {
+    "v6": {
+      "orange": {
+        "precision": 0.5384615384615384,
+        "recall": 0.8974358974358975,
+        "f1": 0.6730769230769231,
+        "tp": 35,
+        "fp": 30,
+        "fn": 4,
+        "count_mae": 0.38636363636363635
+      },
+      "mae": 0.7159090909090909,
+      "orange_negative": 25
+    },
+    "veto_0": {
+      "orange": {
+        "precision": 1.0,
+        "recall": 0.2564102564102564,
+        "f1": 0.40816326530612246,
+        "tp": 10,
+        "fp": 0,
+        "fn": 29,
+        "count_mae": 0.32954545454545453
+      },
+      "mae": 0.6363636363636364,
+      "orange_negative": 0
+    },
+    "veto_0.01": {
+      "orange": {
+        "precision": 0.967741935483871,
+        "recall": 0.7692307692307693,
+        "f1": 0.8571428571428571,
+        "tp": 30,
+        "fp": 1,
+        "fn": 9,
+        "count_mae": 0.11363636363636363
+      },
+      "mae": 0.4431818181818182,
+      "orange_negative": 0
+    },
+    "veto_0.02": {
+      "orange": {
+        "precision": 0.8421052631578947,
+        "recall": 0.8205128205128205,
+        "f1": 0.8311688311688312,
+        "tp": 32,
+        "fp": 6,
+        "fn": 7,
+        "count_mae": 0.14772727272727273
+      },
+      "mae": 0.4772727272727273,
+      "orange_negative": 3
+    },
+    "veto_0.03": {
+      "orange": {
+        "precision": 0.7954545454545454,
+        "recall": 0.8974358974358975,
+        "f1": 0.8433734939759037,
+        "tp": 35,
+        "fp": 9,
+        "fn": 4,
+        "count_mae": 0.14772727272727273
+      },
+      "mae": 0.4772727272727273,
+      "orange_negative": 5
+    }
+  }
+}
